@@ -1,18 +1,10 @@
 {
   "ticker": "PTON",
-  "updated": "2026-12-01 09:59:01",
+  "updated": "2026-12-02 12:02:47",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-01",
-      "open": 6.3,
-      "high": 6.54,
-      "low": 6.18,
-      "close": 6.48,
-      "volume": 13359100
-    },
     {
       "date": "2026-06-02",
       "open": 6.39,
@@ -1020,6 +1012,14 @@
       "low": 5.41,
       "close": 5.65,
       "volume": 11653600
+    },
+    {
+      "date": "2026-12-01",
+      "open": 5.55,
+      "high": 5.69,
+      "low": 5.535,
+      "close": 5.63,
+      "volume": 10512700
     }
   ]
 }

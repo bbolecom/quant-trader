@@ -1,18 +1,10 @@
 {
   "ticker": "SG",
-  "updated": "2026-12-01 09:58:57",
+  "updated": "2026-12-02 12:02:39",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-01",
-      "open": 9.72,
-      "high": 10.21,
-      "low": 9.1,
-      "close": 9.57,
-      "volume": 7031100
-    },
     {
       "date": "2026-06-02",
       "open": 9.39,
@@ -1020,6 +1012,14 @@
       "low": 11.31,
       "close": 12.54,
       "volume": 7524000
+    },
+    {
+      "date": "2026-12-01",
+      "open": 12.68,
+      "high": 13.39,
+      "low": 12.45,
+      "close": 13.38,
+      "volume": 6020900
     }
   ]
 }

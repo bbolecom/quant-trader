@@ -1,18 +1,10 @@
 {
   "ticker": "LIND",
-  "updated": "2026-12-01 09:57:12",
+  "updated": "2026-12-02 12:02:58",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-01",
-      "open": 22.6,
-      "high": 23.73,
-      "low": 22.44,
-      "close": 22.96,
-      "volume": 1430400
-    },
     {
       "date": "2026-06-02",
       "open": 22.73,
@@ -1020,6 +1012,14 @@
       "low": 40.26,
       "close": 40.56,
       "volume": 13603200
+    },
+    {
+      "date": "2026-12-01",
+      "open": 40.51,
+      "high": 40.64,
+      "low": 40.35,
+      "close": 40.36,
+      "volume": 6681700
     }
   ]
 }
