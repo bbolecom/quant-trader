@@ -1,6 +1,6 @@
 {
   "ticker": "MSFT",
-  "updated": "2026-12-02 12:02:43",
+  "updated": "2026-12-02 16:49:59",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 471.96,
       "close": 475.46,
       "volume": 34178800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 475.95,
+      "high": 476.18,
+      "low": 468.065,
+      "close": 471.645,
+      "volume": 6651632
     }
   ]
 }

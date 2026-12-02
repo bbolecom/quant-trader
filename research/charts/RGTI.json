@@ -1,6 +1,6 @@
 {
   "ticker": "RGTI",
-  "updated": "2026-12-02 12:02:54",
+  "updated": "2026-12-02 16:50:03",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 9.03,
       "close": 9.92,
       "volume": 21291500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 9.612,
+      "high": 9.93,
+      "low": 9.51,
+      "close": 9.7586,
+      "volume": 5889222
     }
   ]
 }

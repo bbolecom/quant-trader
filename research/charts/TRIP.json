@@ -1,6 +1,6 @@
 {
   "ticker": "TRIP",
-  "updated": "2026-12-02 12:02:40",
+  "updated": "2026-12-02 16:48:34",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 7.77,
       "close": 7.99,
       "volume": 5206800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 8.04,
+      "high": 8.062,
+      "low": 7.75,
+      "close": 7.91,
+      "volume": 856801
     }
   ]
 }

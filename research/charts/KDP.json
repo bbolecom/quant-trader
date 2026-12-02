@@ -1,6 +1,6 @@
 {
   "ticker": "KDP",
-  "updated": "2026-12-02 12:02:56",
+  "updated": "2026-12-02 16:48:46",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 34.18,
       "close": 34.4,
       "volume": 17623800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 34.75,
+      "high": 35.2079,
+      "low": 34.62,
+      "close": 35.095,
+      "volume": 2235652
     }
   ]
 }

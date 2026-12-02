@@ -1,6 +1,6 @@
 {
   "ticker": "SMMT",
-  "updated": "2026-12-02 12:02:54",
+  "updated": "2026-12-02 16:48:44",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 19.49,
       "close": 23.48,
       "volume": 25284800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 24.15,
+      "high": 26.73,
+      "low": 24.0808,
+      "close": 26.525,
+      "volume": 11702806
     }
   ]
 }

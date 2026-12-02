@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-01",
+  "date": "2026-12-02",
   "market": {
-    "SPY": 732.92,
-    "MA20": 737.14,
-    "弱市": true
+    "SPY": 738.75,
+    "MA20": 735.7,
+    "弱市": false
   },
   "mode": "aggressive",
-  "仓位倍数": 2.0,
+  "仓位倍数": 1.0,
   "config": {
     "min_gain_pct": 15.0,
     "min_vol_ratio": 3.0,

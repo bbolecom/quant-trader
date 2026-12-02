@@ -1,6 +1,6 @@
 {
   "ticker": "LSCC",
-  "updated": "2026-12-02 12:02:40",
+  "updated": "2026-12-02 16:48:34",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 113.72,
       "close": 121.81,
       "volume": 3574600
+    },
+    {
+      "date": "2026-12-02",
+      "open": 119.5,
+      "high": 121.54,
+      "low": 116.82,
+      "close": 119.87,
+      "volume": 942203
     }
   ]
 }

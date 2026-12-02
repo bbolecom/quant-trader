@@ -1,6 +1,6 @@
 {
   "ticker": "SOXL",
-  "updated": "2026-12-02 12:02:56",
+  "updated": "2026-12-02 16:48:46",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 41.22,
       "close": 45.67,
       "volume": 267731100
+    },
+    {
+      "date": "2026-12-02",
+      "open": 42.64,
+      "high": 44.55,
+      "low": 40.3,
+      "close": 42.325,
+      "volume": 161289941
     }
   ]
 }

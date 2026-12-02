@@ -1,6 +1,6 @@
 {
   "ticker": "BTG",
-  "updated": "2026-12-02 12:02:57",
+  "updated": "2026-12-02 16:48:47",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 4.67,
       "close": 4.72,
       "volume": 19006100
+    },
+    {
+      "date": "2026-12-02",
+      "open": 4.81,
+      "high": 4.83,
+      "low": 4.71,
+      "close": 4.715,
+      "volume": 9101394
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "SPY",
-  "updated": "2026-12-02 12:02:41",
+  "updated": "2026-12-02 16:49:58",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 733.44,
       "close": 739.05,
       "volume": 42045500
+    },
+    {
+      "date": "2026-12-02",
+      "open": 737.95,
+      "high": 741.32,
+      "low": 736.7525,
+      "close": 738.96,
+      "volume": 11928720
     }
   ]
 }

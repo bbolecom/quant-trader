@@ -1,6 +1,6 @@
 {
   "ticker": "COHR",
-  "updated": "2026-12-02 12:02:59",
+  "updated": "2026-12-02 16:48:48",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 245.92,
       "close": 265.86,
       "volume": 9964000
+    },
+    {
+      "date": "2026-12-02",
+      "open": 256.0,
+      "high": 269.795,
+      "low": 255.01,
+      "close": 258.4601,
+      "volume": 3497973
     }
   ]
 }

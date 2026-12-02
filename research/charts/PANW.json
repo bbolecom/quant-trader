@@ -1,6 +1,6 @@
 {
   "ticker": "PANW",
-  "updated": "2026-12-02 12:02:40",
+  "updated": "2026-12-02 16:48:34",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 386.45,
       "close": 397.57,
       "volume": 7737400
+    },
+    {
+      "date": "2026-12-02",
+      "open": 392.415,
+      "high": 402.24,
+      "low": 386.46,
+      "close": 397.5,
+      "volume": 2060123
     }
   ]
 }

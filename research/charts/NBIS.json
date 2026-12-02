@@ -1,6 +1,6 @@
 {
   "ticker": "NBIS",
-  "updated": "2026-12-02 12:02:42",
+  "updated": "2026-12-02 16:49:58",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 97.7,
       "close": 103.64,
       "volume": 29518400
+    },
+    {
+      "date": "2026-12-02",
+      "open": 99.22,
+      "high": 105.3,
+      "low": 98.4303,
+      "close": 101.1453,
+      "volume": 10352377
     }
   ]
 }

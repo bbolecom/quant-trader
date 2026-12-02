@@ -1,6 +1,6 @@
 {
   "ticker": "GOOGL",
-  "updated": "2026-12-02 12:02:43",
+  "updated": "2026-12-02 16:49:59",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 294.55,
       "close": 299.98,
       "volume": 41745900
+    },
+    {
+      "date": "2026-12-02",
+      "open": 298.415,
+      "high": 299.935,
+      "low": 290.8,
+      "close": 293.39,
+      "volume": 10576616
     }
   ]
 }

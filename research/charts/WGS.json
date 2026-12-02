@@ -1,6 +1,6 @@
 {
   "ticker": "WGS",
-  "updated": "2026-12-02 12:02:40",
+  "updated": "2026-12-02 16:48:34",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 55.23,
       "close": 55.93,
       "volume": 1104900
+    },
+    {
+      "date": "2026-12-02",
+      "open": 55.04,
+      "high": 59.98,
+      "low": 55.0,
+      "close": 59.43,
+      "volume": 291468
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "BTU",
-  "updated": "2026-12-02 12:02:57",
+  "updated": "2026-12-02 16:48:47",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 17.58,
       "close": 17.7,
       "volume": 2090800
+    },
+    {
+      "date": "2026-12-02",
+      "open": 17.99,
+      "high": 17.99,
+      "low": 17.69,
+      "close": 17.885,
+      "volume": 361870
     }
   ]
 }

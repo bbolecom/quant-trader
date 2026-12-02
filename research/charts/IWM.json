@@ -1,6 +1,6 @@
 {
   "ticker": "IWM",
-  "updated": "2026-12-02 12:02:41",
+  "updated": "2026-12-02 16:49:58",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 272.35,
       "close": 275.52,
       "volume": 21459300
+    },
+    {
+      "date": "2026-12-02",
+      "open": 275.37,
+      "high": 277.545,
+      "low": 274.75,
+      "close": 276.625,
+      "volume": 6888643
     }
   ]
 }

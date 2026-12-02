@@ -1,6 +1,6 @@
 {
   "ticker": "WULF",
-  "updated": "2026-12-02 12:02:39",
+  "updated": "2026-12-02 16:48:33",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 12.4,
       "close": 12.75,
       "volume": 50166200
+    },
+    {
+      "date": "2026-12-02",
+      "open": 12.47,
+      "high": 13.3,
+      "low": 12.44,
+      "close": 13.195,
+      "volume": 14482304
     }
   ]
 }

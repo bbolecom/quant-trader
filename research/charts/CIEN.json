@@ -1,6 +1,6 @@
 {
   "ticker": "CIEN",
-  "updated": "2026-12-02 12:02:57",
+  "updated": "2026-12-02 16:48:46",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 275.19,
       "close": 296.11,
       "volume": 3608700
+    },
+    {
+      "date": "2026-12-02",
+      "open": 288.56,
+      "high": 297.8299,
+      "low": 287.975,
+      "close": 291.835,
+      "volume": 591870
     }
   ]
 }
