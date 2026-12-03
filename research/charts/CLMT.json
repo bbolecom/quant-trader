@@ -1,18 +1,10 @@
 {
   "ticker": "CLMT",
-  "updated": "2026-12-02 16:49:58",
+  "updated": "2026-12-03 16:10:14",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-02",
-      "open": 35.86,
-      "high": 36.3,
-      "low": 35.49,
-      "close": 36.11,
-      "volume": 778100
-    },
     {
       "date": "2026-06-03",
       "open": 37.0,
@@ -1026,8 +1018,16 @@
       "open": 29.43,
       "high": 31.97,
       "low": 29.43,
-      "close": 31.0901,
-      "volume": 680309
+      "close": 31.23,
+      "volume": 2015800
+    },
+    {
+      "date": "2026-12-03",
+      "open": 30.86,
+      "high": 33.44,
+      "low": 30.86,
+      "close": 33.2956,
+      "volume": 534106
     }
   ]
 }

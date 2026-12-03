@@ -1,18 +1,10 @@
 {
   "ticker": "USAR",
-  "updated": "2026-12-02 16:49:57",
+  "updated": "2026-12-03 16:10:13",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-02",
-      "open": 30.52,
-      "high": 31.59,
-      "low": 29.56,
-      "close": 30.7,
-      "volume": 16087900
-    },
     {
       "date": "2026-06-03",
       "open": 31.295,
@@ -1019,15 +1011,23 @@
       "high": 7.51,
       "low": 6.663,
       "close": 7.29,
-      "volume": 25994100
+      "volume": 26051800
     },
     {
       "date": "2026-12-02",
-      "open": 7.19,
-      "high": 8.24,
+      "open": 7.18,
+      "high": 8.429,
       "low": 7.15,
-      "close": 8.075,
-      "volume": 15075315
+      "close": 8.14,
+      "volume": 30435300
+    },
+    {
+      "date": "2026-12-03",
+      "open": 8.13,
+      "high": 8.25,
+      "low": 7.61,
+      "close": 8.235,
+      "volume": 9147827
     }
   ]
 }

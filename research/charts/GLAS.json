@@ -1,18 +1,10 @@
 {
   "ticker": "GLAS",
-  "updated": "2026-12-02 16:48:47",
+  "updated": "2026-12-03 16:10:26",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-02",
-      "open": 11.562,
-      "high": 11.73,
-      "low": 11.03,
-      "close": 11.12,
-      "volume": 159100
-    },
     {
       "date": "2026-06-03",
       "open": 11.46,
@@ -1019,15 +1011,23 @@
       "high": 2.48,
       "low": 1.45,
       "close": 2.36,
-      "volume": 37247900
+      "volume": 37593400
     },
     {
       "date": "2026-12-02",
       "open": 2.3,
       "high": 2.44,
       "low": 2.02,
-      "close": 2.085,
-      "volume": 3716975
+      "close": 2.25,
+      "volume": 5936400
+    },
+    {
+      "date": "2026-12-03",
+      "open": 2.2,
+      "high": 2.2158,
+      "low": 2.01,
+      "close": 2.14,
+      "volume": 1056597
     }
   ]
 }
