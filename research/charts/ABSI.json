@@ -1,18 +1,10 @@
 {
   "ticker": "ABSI",
-  "updated": "2026-12-03 16:10:14",
+  "updated": "2026-12-03 21:00:11",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-03",
-      "open": 6.31,
-      "high": 6.31,
-      "low": 5.7,
-      "close": 5.94,
-      "volume": 5123600
-    },
     {
       "date": "2026-06-04",
       "open": 5.99,
@@ -1026,8 +1018,8 @@
       "open": 10.74,
       "high": 11.17,
       "low": 10.51,
-      "close": 10.9887,
-      "volume": 907081
+      "close": 10.61,
+      "volume": 4237181
     }
   ]
 }

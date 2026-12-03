@@ -1,18 +1,10 @@
 {
   "ticker": "SPCE",
-  "updated": "2026-12-03 16:10:16",
+  "updated": "2026-12-03 21:01:14",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-03",
-      "open": 4.58,
-      "high": 5.088,
-      "low": 4.19,
-      "close": 4.29,
-      "volume": 56417300
-    },
     {
       "date": "2026-06-04",
       "open": 4.2,
@@ -1019,15 +1011,15 @@
       "high": 1.27,
       "low": 1.13,
       "close": 1.26,
-      "volume": 8203600
+      "volume": 8330700
     },
     {
       "date": "2026-12-03",
       "open": 1.25,
       "high": 1.37,
       "low": 1.2201,
-      "close": 1.342,
-      "volume": 3281316
+      "close": 1.345,
+      "volume": 8511610
     }
   ]
 }

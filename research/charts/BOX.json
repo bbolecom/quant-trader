@@ -1,18 +1,10 @@
 {
   "ticker": "BOX",
-  "updated": "2026-12-03 16:10:13",
+  "updated": "2026-12-03 21:00:11",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-03",
-      "open": 27.22,
-      "high": 27.345,
-      "low": 26.37,
-      "close": 26.69,
-      "volume": 1890900
-    },
     {
       "date": "2026-06-04",
       "open": 27.12,
@@ -1026,8 +1018,8 @@
       "open": 48.6,
       "high": 49.7375,
       "low": 47.64,
-      "close": 48.08,
-      "volume": 2711754
+      "close": 48.04,
+      "volume": 4854342
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "ticker": "CDNA",
-  "updated": "2026-12-03 16:10:13",
+  "updated": "2026-12-03 21:00:10",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-03",
-      "open": 22.11,
-      "high": 22.32,
-      "low": 21.58,
-      "close": 22.31,
-      "volume": 700300
-    },
     {
       "date": "2026-06-04",
       "open": 22.77,
@@ -1024,10 +1016,10 @@
     {
       "date": "2026-12-03",
       "open": 85.8,
-      "high": 87.2685,
-      "low": 84.5,
-      "close": 86.605,
-      "volume": 207688
+      "high": 87.37,
+      "low": 82.02,
+      "close": 84.71,
+      "volume": 1211456
     }
   ]
 }

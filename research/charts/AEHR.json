@@ -1,18 +1,10 @@
 {
   "ticker": "AEHR",
-  "updated": "2026-12-03 16:10:19",
+  "updated": "2026-12-03 21:01:15",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-03",
-      "open": 113.0,
-      "high": 121.8,
-      "low": 111.2,
-      "close": 114.59,
-      "volume": 2769100
-    },
     {
       "date": "2026-06-04",
       "open": 105.34,
@@ -1019,15 +1011,15 @@
       "high": 54.7,
       "low": 51.8,
       "close": 53.83,
-      "volume": 1789800
+      "volume": 1808600
     },
     {
       "date": "2026-12-03",
       "open": 54.73,
-      "high": 58.53,
+      "high": 59.25,
       "low": 54.33,
-      "close": 58.31,
-      "volume": 717625
+      "close": 57.18,
+      "volume": 1653117
     }
   ]
 }

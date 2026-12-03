@@ -1,18 +1,10 @@
 {
   "ticker": "NFE",
-  "updated": "2026-12-03 16:10:21",
+  "updated": "2026-12-03 21:01:15",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-03",
-      "open": 25.85,
-      "high": 27.15,
-      "low": 25.0,
-      "close": 25.0,
-      "volume": 80096
-    },
     {
       "date": "2026-06-04",
       "open": 25.95,
@@ -1025,9 +1017,9 @@
       "date": "2026-12-03",
       "open": 5.24,
       "high": 5.9,
-      "low": 5.24,
-      "close": 5.7529,
-      "volume": 125816
+      "low": 5.0,
+      "close": 5.55,
+      "volume": 412167
     }
   ]
 }

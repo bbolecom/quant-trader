@@ -1,18 +1,10 @@
 {
   "ticker": "GTLB",
-  "updated": "2026-12-03 16:10:12",
+  "updated": "2026-12-03 21:00:10",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-03",
-      "open": 30.83,
-      "high": 31.7,
-      "low": 29.25,
-      "close": 30.93,
-      "volume": 17622100
-    },
     {
       "date": "2026-06-04",
       "open": 31.345,
@@ -1019,15 +1011,15 @@
       "high": 58.51,
       "low": 49.29,
       "close": 53.71,
-      "volume": 20094300
+      "volume": 20109500
     },
     {
       "date": "2026-12-03",
       "open": 53.51,
-      "high": 53.97,
+      "high": 54.48,
       "low": 51.6501,
-      "close": 52.655,
-      "volume": 969458
+      "close": 54.14,
+      "volume": 5650654
     }
   ]
 }

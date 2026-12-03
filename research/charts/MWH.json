@@ -1,18 +1,10 @@
 {
   "ticker": "MWH",
-  "updated": "2026-12-03 16:10:13",
+  "updated": "2026-12-03 21:00:10",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-03",
-      "open": 36.5,
-      "high": 36.98,
-      "low": 34.73,
-      "close": 34.87,
-      "volume": 2195800
-    },
     {
       "date": "2026-06-04",
       "open": 34.58,
@@ -1024,10 +1016,10 @@
     {
       "date": "2026-12-03",
       "open": 31.78,
-      "high": 32.58,
+      "high": 32.6587,
       "low": 31.1994,
-      "close": 32.42,
-      "volume": 306070
+      "close": 31.61,
+      "volume": 2090140
     }
   ]
 }

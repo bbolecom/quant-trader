@@ -1,18 +1,10 @@
 {
   "ticker": "VC",
-  "updated": "2026-12-03 16:10:13",
+  "updated": "2026-12-03 21:00:10",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-03",
-      "open": 122.23,
-      "high": 125.12,
-      "low": 121.83,
-      "close": 123.15,
-      "volume": 423600
-    },
     {
       "date": "2026-06-04",
       "open": 122.46,
@@ -1024,10 +1016,10 @@
     {
       "date": "2026-12-03",
       "open": 87.71,
-      "high": 91.6,
+      "high": 91.99,
       "low": 87.17,
-      "close": 91.06,
-      "volume": 173889
+      "close": 91.74,
+      "volume": 875637
     }
   ]
 }

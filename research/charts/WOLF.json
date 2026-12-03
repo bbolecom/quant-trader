@@ -1,18 +1,10 @@
 {
   "ticker": "WOLF",
-  "updated": "2026-12-03 16:10:22",
+  "updated": "2026-12-03 21:01:16",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-03",
-      "open": 65.9,
-      "high": 67.25,
-      "low": 60.34,
-      "close": 61.67,
-      "volume": 8006600
-    },
     {
       "date": "2026-06-04",
       "open": 57.3,
@@ -1024,10 +1016,10 @@
     {
       "date": "2026-12-03",
       "open": 21.69,
-      "high": 22.68,
+      "high": 22.875,
       "low": 21.0744,
-      "close": 22.65,
-      "volume": 378059
+      "close": 22.12,
+      "volume": 1423337
     }
   ]
 }
