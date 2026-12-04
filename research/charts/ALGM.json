@@ -1,18 +1,10 @@
 {
   "ticker": "ALGM",
-  "updated": "2026-12-04 08:55:56",
+  "updated": "2026-12-04 21:44:17",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-04",
-      "open": 51.02,
-      "high": 54.4,
-      "low": 50.0,
-      "close": 53.62,
-      "volume": 2090800
-    },
     {
       "date": "2026-06-05",
       "open": 51.5,
@@ -1020,6 +1012,14 @@
       "low": 31.51,
       "close": 33.57,
       "volume": 2831700
+    },
+    {
+      "date": "2026-12-04",
+      "open": 31.78,
+      "high": 32.51,
+      "low": 30.25,
+      "close": 30.66,
+      "volume": 2544014
     }
   ]
 }

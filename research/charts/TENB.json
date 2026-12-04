@@ -1,18 +1,10 @@
 {
   "ticker": "TENB",
-  "updated": "2026-12-04 10:40:25",
+  "updated": "2026-12-04 21:44:20",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-04",
-      "open": 29.31,
-      "high": 30.13,
-      "low": 28.53,
-      "close": 29.29,
-      "volume": 3875000
-    },
     {
       "date": "2026-06-05",
       "open": 29.24,
@@ -1020,6 +1012,14 @@
       "low": 51.0,
       "close": 55.97,
       "volume": 7837000
+    },
+    {
+      "date": "2026-12-04",
+      "open": 55.7,
+      "high": 57.45,
+      "low": 55.22,
+      "close": 56.11,
+      "volume": 2408601
     }
   ]
 }

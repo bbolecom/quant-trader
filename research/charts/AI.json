@@ -1,18 +1,10 @@
 {
   "ticker": "AI",
-  "updated": "2026-12-04 10:41:21",
+  "updated": "2026-12-04 21:44:09",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-04",
-      "open": 11.22,
-      "high": 11.27,
-      "low": 10.07,
-      "close": 10.58,
-      "volume": 18204000
-    },
     {
       "date": "2026-06-05",
       "open": 10.48,
@@ -1019,7 +1011,15 @@
       "high": 9.0,
       "low": 7.15,
       "close": 7.19,
-      "volume": 32733200
+      "volume": 32896400
+    },
+    {
+      "date": "2026-12-04",
+      "open": 7.03,
+      "high": 7.12,
+      "low": 6.66,
+      "close": 6.73,
+      "volume": 17200806
     }
   ]
 }

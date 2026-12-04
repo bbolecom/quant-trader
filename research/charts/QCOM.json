@@ -1,17 +1,17 @@
 {
   "ticker": "QCOM",
-  "updated": "2026-12-04 10:41:23",
+  "updated": "2026-12-04 21:44:17",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
     {
       "date": "2026-06-04",
-      "open": 239.45,
-      "high": 246.7,
-      "low": 235.32,
-      "close": 242.57,
-      "volume": 14185600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 0
     },
     {
       "date": "2026-06-05",
@@ -1019,7 +1019,15 @@
       "high": 169.4,
       "low": 164.0,
       "close": 169.03,
-      "volume": 8621700
+      "volume": 8632400
+    },
+    {
+      "date": "2026-12-04",
+      "open": 162.68,
+      "high": 167.73,
+      "low": 161.84,
+      "close": 161.97,
+      "volume": 11086762
     }
   ]
 }

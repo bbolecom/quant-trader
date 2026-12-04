@@ -1,18 +1,10 @@
 {
   "ticker": "QUBT",
-  "updated": "2026-12-04 10:41:20",
+  "updated": "2026-12-04 21:44:07",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-04",
-      "open": 11.0,
-      "high": 11.408,
-      "low": 10.73,
-      "close": 11.19,
-      "volume": 17495300
-    },
     {
       "date": "2026-06-05",
       "open": 10.9,
@@ -1019,7 +1011,15 @@
       "high": 6.34,
       "low": 5.63,
       "close": 6.21,
-      "volume": 28071900
+      "volume": 28199600
+    },
+    {
+      "date": "2026-12-04",
+      "open": 6.02,
+      "high": 6.36,
+      "low": 5.5,
+      "close": 5.63,
+      "volume": 15351915
     }
   ]
 }

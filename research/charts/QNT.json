@@ -1,18 +1,10 @@
 {
   "ticker": "QNT",
-  "updated": "2026-12-04 10:41:23",
+  "updated": "2026-12-04 21:44:18",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-04",
-      "open": 68.0,
-      "high": 71.35,
-      "low": 59.89,
-      "close": 60.38,
-      "volume": 29612000
-    },
     {
       "date": "2026-06-05",
       "open": 59.8,
@@ -1019,7 +1011,15 @@
       "high": 57.23,
       "low": 46.9,
       "close": 56.15,
-      "volume": 12191500
+      "volume": 12225300
+    },
+    {
+      "date": "2026-12-04",
+      "open": 53.66,
+      "high": 62.61,
+      "low": 51.2,
+      "close": 51.52,
+      "volume": 10190336
     }
   ]
 }
