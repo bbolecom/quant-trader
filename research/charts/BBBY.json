@@ -1,6 +1,6 @@
 {
   "ticker": "BBBY",
-  "updated": "2026-12-04 21:44:11",
+  "updated": "2026-12-05 02:57:12",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -788,6 +788,14 @@
       "low": 1.28,
       "close": 1.3,
       "volume": 1938300
+    },
+    {
+      "date": "2026-12-04",
+      "open": 1.32,
+      "high": 1.33,
+      "low": 1.27,
+      "close": 1.3,
+      "volume": 2502100
     }
   ]
 }
