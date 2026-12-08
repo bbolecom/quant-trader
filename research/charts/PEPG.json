@@ -1,18 +1,10 @@
 {
   "ticker": "PEPG",
-  "updated": "2026-12-05 03:06:47",
+  "updated": "2026-12-08 03:15:57",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-05",
-      "open": 1.48,
-      "high": 1.49,
-      "low": 1.39,
-      "close": 1.41,
-      "volume": 604100
-    },
     {
       "date": "2026-06-08",
       "open": 1.43,
@@ -1020,6 +1012,14 @@
       "low": 4.12,
       "close": 4.435,
       "volume": 1503200
+    },
+    {
+      "date": "2026-12-07",
+      "open": 4.38,
+      "high": 4.51,
+      "low": 4.25,
+      "close": 4.49,
+      "volume": 1751200
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "ticker": "SVIX",
-  "updated": "2026-12-05 03:06:49",
+  "updated": "2026-12-08 03:15:59",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-05",
-      "open": 22.735,
-      "high": 22.83,
-      "low": 20.94,
-      "close": 21.42,
-      "volume": 4361700
-    },
     {
       "date": "2026-06-08",
       "open": 21.94,
@@ -1019,7 +1011,15 @@
       "high": 20.57,
       "low": 19.16,
       "close": 19.26,
-      "volume": 6287900
+      "volume": 6345400
+    },
+    {
+      "date": "2026-12-07",
+      "open": 19.17,
+      "high": 19.24,
+      "low": 17.71,
+      "close": 18.25,
+      "volume": 6219400
     }
   ]
 }

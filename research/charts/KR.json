@@ -1,18 +1,10 @@
 {
   "ticker": "KR",
-  "updated": "2026-12-05 03:06:59",
+  "updated": "2026-12-08 03:16:09",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-05",
-      "open": 62.7,
-      "high": 64.2,
-      "low": 62.7,
-      "close": 63.57,
-      "volume": 8814700
-    },
     {
       "date": "2026-06-08",
       "open": 62.75,
@@ -1020,6 +1012,14 @@
       "low": 68.6,
       "close": 70.3,
       "volume": 8118100
+    },
+    {
+      "date": "2026-12-07",
+      "open": 71.84,
+      "high": 71.84,
+      "low": 70.11,
+      "close": 70.32,
+      "volume": 5846000
     }
   ]
 }

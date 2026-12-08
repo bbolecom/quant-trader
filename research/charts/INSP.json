@@ -1,18 +1,10 @@
 {
   "ticker": "INSP",
-  "updated": "2026-12-05 03:06:47",
+  "updated": "2026-12-08 03:15:57",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-05",
-      "open": 42.85,
-      "high": 43.2,
-      "low": 41.01,
-      "close": 41.19,
-      "volume": 725000
-    },
     {
       "date": "2026-06-08",
       "open": 40.85,
@@ -1020,6 +1012,14 @@
       "low": 56.615,
       "close": 60.31,
       "volume": 632900
+    },
+    {
+      "date": "2026-12-07",
+      "open": 61.45,
+      "high": 62.53,
+      "low": 58.8,
+      "close": 59.65,
+      "volume": 697600
     }
   ]
 }

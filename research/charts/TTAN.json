@@ -1,18 +1,10 @@
 {
   "ticker": "TTAN",
-  "updated": "2026-12-05 03:06:46",
+  "updated": "2026-12-08 03:15:56",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-05",
-      "open": 83.05,
-      "high": 84.09,
-      "low": 75.55,
-      "close": 77.4,
-      "volume": 4697500
-    },
     {
       "date": "2026-06-08",
       "open": 77.25,
@@ -1020,6 +1012,14 @@
       "low": 74.34,
       "close": 77.08,
       "volume": 2357200
+    },
+    {
+      "date": "2026-12-07",
+      "open": 79.2,
+      "high": 81.105,
+      "low": 77.15,
+      "close": 77.92,
+      "volume": 1321900
     }
   ]
 }
