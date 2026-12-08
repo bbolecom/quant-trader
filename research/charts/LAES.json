@@ -1,18 +1,10 @@
 {
   "ticker": "LAES",
-  "updated": "2026-12-05 02:55:41",
+  "updated": "2026-12-08 07:08:16",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-05",
-      "open": 3.536,
-      "high": 3.56,
-      "low": 3.06,
-      "close": 3.2,
-      "volume": 17959800
-    },
     {
       "date": "2026-06-08",
       "open": 3.35,
@@ -1019,7 +1011,15 @@
       "high": 3.76,
       "low": 3.2,
       "close": 3.37,
-      "volume": 54645300
+      "volume": 56524600
+    },
+    {
+      "date": "2026-12-07",
+      "open": 3.615,
+      "high": 3.98,
+      "low": 3.4,
+      "close": 3.72,
+      "volume": 66598300
     }
   ]
 }
