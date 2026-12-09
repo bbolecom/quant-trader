@@ -1,18 +1,10 @@
 {
   "ticker": "AMPX",
-  "updated": "2026-12-08 07:08:17",
+  "updated": "2026-12-09 00:26:25",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-08",
-      "open": 20.22,
-      "high": 20.441,
-      "low": 18.5,
-      "close": 18.83,
-      "volume": 4967300
-    },
     {
       "date": "2026-06-09",
       "open": 19.23,
@@ -1019,7 +1011,15 @@
       "high": 7.13,
       "low": 6.58,
       "close": 6.64,
-      "volume": 4682200
+      "volume": 4761100
+    },
+    {
+      "date": "2026-12-08",
+      "open": 6.87,
+      "high": 7.03,
+      "low": 6.645,
+      "close": 7.01,
+      "volume": 3898760
     }
   ]
 }

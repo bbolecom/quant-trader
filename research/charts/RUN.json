@@ -1,18 +1,10 @@
 {
   "ticker": "RUN",
-  "updated": "2026-12-08 07:08:19",
+  "updated": "2026-12-09 00:26:28",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-08",
-      "open": 13.755,
-      "high": 13.985,
-      "low": 13.08,
-      "close": 13.46,
-      "volume": 7683700
-    },
     {
       "date": "2026-06-09",
       "open": 13.48,
@@ -1020,6 +1012,14 @@
       "low": 6.785,
       "close": 7.07,
       "volume": 8317400
+    },
+    {
+      "date": "2026-12-08",
+      "open": 7.13,
+      "high": 7.13,
+      "low": 6.66,
+      "close": 6.87,
+      "volume": 7080714
     }
   ]
 }

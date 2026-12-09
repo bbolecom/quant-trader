@@ -1,17 +1,17 @@
 {
   "ticker": "SM",
-  "updated": "2026-12-08 07:08:16",
+  "updated": "2026-12-09 00:26:24",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
     {
       "date": "2026-06-08",
-      "open": 32.5,
-      "high": 33.01,
-      "low": 32.3,
-      "close": 32.37,
-      "volume": 2467600
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 0
     },
     {
       "date": "2026-06-09",
@@ -1020,6 +1020,14 @@
       "low": 30.3,
       "close": 31.74,
       "volume": 7620500
+    },
+    {
+      "date": "2026-12-08",
+      "open": 32.02,
+      "high": 32.59,
+      "low": 31.4,
+      "close": 31.56,
+      "volume": 5231949
     }
   ]
 }

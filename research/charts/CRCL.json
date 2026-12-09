@@ -1,18 +1,10 @@
 {
   "ticker": "CRCL",
-  "updated": "2026-12-08 07:07:16",
+  "updated": "2026-12-09 00:26:34",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-08",
-      "open": 84.01,
-      "high": 84.13,
-      "low": 81.4,
-      "close": 82.53,
-      "volume": 10609400
-    },
     {
       "date": "2026-06-09",
       "open": 81.165,
@@ -1019,7 +1011,15 @@
       "high": 47.8,
       "low": 44.0,
       "close": 45.57,
-      "volume": 12529200
+      "volume": 12640300
+    },
+    {
+      "date": "2026-12-08",
+      "open": 45.87,
+      "high": 47.44,
+      "low": 45.17,
+      "close": 46.42,
+      "volume": 7348036
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "ticker": "MMSI",
-  "updated": "2026-12-08 07:08:16",
+  "updated": "2026-12-09 00:26:23",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-08",
-      "open": 64.72,
-      "high": 66.43,
-      "low": 64.04,
-      "close": 66.03,
-      "volume": 1176400
-    },
     {
       "date": "2026-06-09",
       "open": 66.62,
@@ -1020,6 +1012,14 @@
       "low": 82.47,
       "close": 91.09,
       "volume": 1873600
+    },
+    {
+      "date": "2026-12-08",
+      "open": 91.9,
+      "high": 91.98,
+      "low": 89.14,
+      "close": 89.42,
+      "volume": 903821
     }
   ]
 }
