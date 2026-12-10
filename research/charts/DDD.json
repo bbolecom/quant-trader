@@ -1,18 +1,10 @@
 {
   "ticker": "DDD",
-  "updated": "2026-12-09 05:51:00",
+  "updated": "2026-12-10 04:47:41",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-09",
-      "open": 3.02,
-      "high": 3.17,
-      "low": 2.78,
-      "close": 2.95,
-      "volume": 4583000
-    },
     {
       "date": "2026-06-10",
       "open": 2.9,
@@ -1020,6 +1012,14 @@
       "low": 1.17,
       "close": 1.21,
       "volume": 4396900
+    },
+    {
+      "date": "2026-12-09",
+      "open": 1.2,
+      "high": 1.27,
+      "low": 1.2,
+      "close": 1.25,
+      "volume": 4019100
     }
   ]
 }

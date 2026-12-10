@@ -1,18 +1,10 @@
 {
   "ticker": "SAIL",
-  "updated": "2026-12-09 05:50:56",
+  "updated": "2026-12-10 04:47:35",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-09",
-      "open": 15.32,
-      "high": 16.4,
-      "low": 14.99,
-      "close": 15.66,
-      "volume": 11910800
-    },
     {
       "date": "2026-06-10",
       "open": 15.56,
@@ -1019,7 +1011,15 @@
       "high": 26.93,
       "low": 24.4,
       "close": 26.19,
-      "volume": 25786300
+      "volume": 25866200
+    },
+    {
+      "date": "2026-12-09",
+      "open": 24.46,
+      "high": 24.94,
+      "low": 23.7,
+      "close": 23.94,
+      "volume": 22413500
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "ticker": "RDW",
-  "updated": "2026-12-09 05:50:59",
+  "updated": "2026-12-10 04:47:39",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-09",
-      "open": 17.0,
-      "high": 18.03,
-      "low": 14.76,
-      "close": 15.75,
-      "volume": 69151600
-    },
     {
       "date": "2026-06-10",
       "open": 15.89,
@@ -1019,7 +1011,15 @@
       "high": 6.73,
       "low": 6.5,
       "close": 6.69,
-      "volume": 8183200
+      "volume": 8201000
+    },
+    {
+      "date": "2026-12-09",
+      "open": 6.71,
+      "high": 7.06,
+      "low": 6.68,
+      "close": 6.89,
+      "volume": 12041200
     }
   ]
 }
