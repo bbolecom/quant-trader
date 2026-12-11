@@ -1,18 +1,10 @@
 {
   "ticker": "DNTH",
-  "updated": "2026-12-10 09:42:13",
+  "updated": "2026-12-11 06:52:25",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-10",
-      "open": 72.9,
-      "high": 78.28,
-      "low": 68.85,
-      "close": 76.42,
-      "volume": 4705500
-    },
     {
       "date": "2026-06-11",
       "open": 76.81,
@@ -1020,6 +1012,14 @@
       "low": 88.12,
       "close": 98.09,
       "volume": 4452400
+    },
+    {
+      "date": "2026-12-10",
+      "open": 97.0,
+      "high": 99.24,
+      "low": 91.97,
+      "close": 94.45,
+      "volume": 1561600
     }
   ]
 }

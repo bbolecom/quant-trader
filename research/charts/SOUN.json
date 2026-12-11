@@ -1,18 +1,10 @@
 {
   "ticker": "SOUN",
-  "updated": "2026-12-10 09:43:12",
+  "updated": "2026-12-11 06:52:17",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-10",
-      "open": 6.82,
-      "high": 7.17,
-      "low": 6.75,
-      "close": 6.75,
-      "volume": 25840900
-    },
     {
       "date": "2026-06-11",
       "open": 6.645,
@@ -1019,7 +1011,15 @@
       "high": 2.88,
       "low": 2.76,
       "close": 2.85,
-      "volume": 12526200
+      "volume": 12617400
+    },
+    {
+      "date": "2026-12-10",
+      "open": 2.805,
+      "high": 2.88,
+      "low": 2.64,
+      "close": 2.64,
+      "volume": 11219300
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "ticker": "CNR",
-  "updated": "2026-12-10 09:43:11",
+  "updated": "2026-12-11 06:52:15",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-10",
-      "open": 92.38,
-      "high": 93.64,
-      "low": 90.425,
-      "close": 91.28,
-      "volume": 745200
-    },
     {
       "date": "2026-06-11",
       "open": 92.35,
@@ -1020,6 +1012,14 @@
       "low": 72.655,
       "close": 77.78,
       "volume": 952900
+    },
+    {
+      "date": "2026-12-10",
+      "open": 77.92,
+      "high": 77.92,
+      "low": 75.0,
+      "close": 75.25,
+      "volume": 781900
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "ticker": "CIFR",
-  "updated": "2026-12-10 09:42:13",
+  "updated": "2026-12-11 06:52:25",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-10",
-      "open": 22.689,
-      "high": 23.59,
-      "low": 20.93,
-      "close": 21.02,
-      "volume": 19874000
-    },
     {
       "date": "2026-06-11",
       "open": 20.78,
@@ -1019,7 +1011,15 @@
       "high": 7.58,
       "low": 6.55,
       "close": 7.55,
-      "volume": 60753400
+      "volume": 61000300
+    },
+    {
+      "date": "2026-12-10",
+      "open": 7.4,
+      "high": 8.07,
+      "low": 7.235,
+      "close": 7.38,
+      "volume": 61110700
     }
   ]
 }
