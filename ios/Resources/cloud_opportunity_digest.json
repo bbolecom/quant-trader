@@ -1,8 +1,8 @@
 {
-  "date": "2026-12-10",
-  "updated": "2026-12-10 09:43:15",
-  "title": "📊 量化机会 54条 · 2026-12-10",
-  "total_actionable": 54,
+  "date": "2026-12-11",
+  "updated": "2026-12-11 10:57:02",
+  "title": "📊 量化机会 53条 · 2026-12-11",
+  "total_actionable": 53,
   "strategies": [
     {
       "id": "daily_pick",
@@ -11,11 +11,11 @@
       "actionable": 4,
       "symbols": [
         "—",
-        "USAR",
-        "MU"
+        "LAES",
+        "FRHC"
       ],
       "has_data": true,
-      "data_date": "2026-12-10"
+      "data_date": "2026-12-11"
     },
     {
       "id": "fleet_csp",
@@ -37,7 +37,7 @@
         "QQQ"
       ],
       "has_data": true,
-      "data_date": "2026-12-10"
+      "data_date": "2026-12-11"
     },
     {
       "id": "vrp",
@@ -50,7 +50,7 @@
         "GOOGL"
       ],
       "has_data": true,
-      "data_date": "2026-12-10"
+      "data_date": "2026-12-11"
     },
     {
       "id": "capital_flow",
@@ -58,12 +58,12 @@
       "path": "research/flow_daily_today.json",
       "actionable": 8,
       "symbols": [
-        "CPB",
-        "RIVN",
-        "PPL"
+        "CNP",
+        "CIEN",
+        "CLF"
       ],
       "has_data": true,
-      "data_date": "2026-12-10"
+      "data_date": "2026-12-11"
     },
     {
       "id": "flow_strategy",
@@ -78,12 +78,10 @@
       "id": "gainer10",
       "name": "涨幅榜多空",
       "path": "research/gainer10_today.json",
-      "actionable": 1,
-      "symbols": [
-        "LCID"
-      ],
+      "actionable": 0,
+      "symbols": [],
       "has_data": true,
-      "data_date": "2026-12-10"
+      "data_date": "2026-12-11"
     },
     {
       "id": "extreme20",
@@ -92,7 +90,7 @@
       "actionable": 0,
       "symbols": [],
       "has_data": true,
-      "data_date": "2026-12-10"
+      "data_date": "2026-12-11"
     },
     {
       "id": "meme_long",
@@ -105,18 +103,16 @@
         "TTMI"
       ],
       "has_data": true,
-      "data_date": "2026-12-10"
+      "data_date": "2026-12-11"
     },
     {
       "id": "whipsaw_short",
       "name": "做空涨幅榜·卖Call价差",
       "path": "research/whipsaw_short_today.json",
       "actionable": 0,
-      "symbols": [
-        "NUS"
-      ],
+      "symbols": [],
       "has_data": true,
-      "data_date": "2026-12-10"
+      "data_date": "2026-12-11"
     },
     {
       "id": "short_squeeze",
@@ -133,7 +129,7 @@
     }
   ],
   "push_preview": {
-    "title": "📊 量化机会 54条 · 2026-12-10",
-    "body": "大盘 🔴 弱市（SPY<MA50） · 每日选股可开 4\n• 每日选股 · 统一入口: 4 · —、USAR、MU\n• VRP波动率溢价: 5 · META、AMZN、GOOGL\n• 资金流向操盘痕迹: 8 · CPB、RIVN、PPL\n• 涨幅榜多空: 1 · LCID\n• Meme规律 · Ultra80: 35 · PLTR、SMCI、TTMI\n• 安飞士做空: 1 · SPCE、MBX、ORKA"
+    "title": "📊 量化机会 53条 · 2026-12-11",
+    "body": "大盘 🔴 弱市（SPY<MA50） · 每日选股可开 4\n• 每日选股 · 统一入口: 4 · —、LAES、FRHC\n• VRP波动率溢价: 5 · META、AMZN、GOOGL\n• 资金流向操盘痕迹: 8 · CNP、CIEN、CLF\n• Meme规律 · Ultra80: 35 · PLTR、SMCI、TTMI\n• 安飞士做空: 1 · SPCE、MBX、ORKA"
   }
 }
