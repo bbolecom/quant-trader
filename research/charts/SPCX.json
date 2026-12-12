@@ -1,6 +1,6 @@
 {
   "ticker": "SPCX",
-  "updated": "2026-12-11 10:55:28",
+  "updated": "2026-12-12 06:50:00",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1011,7 +1011,15 @@
       "high": 143.29,
       "low": 137.38,
       "close": 139.22,
-      "volume": 93787900
+      "volume": 94395100
+    },
+    {
+      "date": "2026-12-11",
+      "open": 138.67,
+      "high": 146.9,
+      "low": 136.6,
+      "close": 144.76,
+      "volume": 220444400
     }
   ]
 }

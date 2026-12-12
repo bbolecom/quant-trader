@@ -1,18 +1,10 @@
 {
   "ticker": "BORR",
-  "updated": "2026-12-11 10:56:52",
+  "updated": "2026-12-12 06:49:50",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-11",
-      "open": 4.66,
-      "high": 4.75,
-      "low": 4.555,
-      "close": 4.66,
-      "volume": 9681700
-    },
     {
       "date": "2026-06-12",
       "open": 4.67,
@@ -1020,6 +1012,14 @@
       "low": 4.25,
       "close": 4.57,
       "volume": 11130000
+    },
+    {
+      "date": "2026-12-11",
+      "open": 4.36,
+      "high": 4.56,
+      "low": 4.36,
+      "close": 4.41,
+      "volume": 17381300
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "ticker": "XPEV",
-  "updated": "2026-12-11 10:56:53",
+  "updated": "2026-12-12 06:49:50",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-11",
-      "open": 14.46,
-      "high": 14.555,
-      "low": 13.98,
-      "close": 14.46,
-      "volume": 11604300
-    },
     {
       "date": "2026-06-12",
       "open": 14.71,
@@ -1019,7 +1011,15 @@
       "high": 8.64,
       "low": 8.43,
       "close": 8.54,
-      "volume": 15469900
+      "volume": 15489200
+    },
+    {
+      "date": "2026-12-11",
+      "open": 8.78,
+      "high": 9.03,
+      "low": 8.78,
+      "close": 8.91,
+      "volume": 10082500
     }
   ]
 }

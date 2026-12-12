@@ -1,18 +1,10 @@
 {
   "ticker": "VSNT",
-  "updated": "2026-12-11 10:56:53",
+  "updated": "2026-12-12 06:49:50",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-11",
-      "open": 39.87,
-      "high": 40.26,
-      "low": 39.2,
-      "close": 40.09,
-      "volume": 1788600
-    },
     {
       "date": "2026-06-12",
       "open": 40.06,
@@ -1020,6 +1012,14 @@
       "low": 35.93,
       "close": 37.72,
       "volume": 2410000
+    },
+    {
+      "date": "2026-12-11",
+      "open": 38.21,
+      "high": 38.32,
+      "low": 37.02,
+      "close": 37.045,
+      "volume": 2289300
     }
   ]
 }

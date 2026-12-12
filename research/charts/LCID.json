@@ -1,18 +1,10 @@
 {
   "ticker": "LCID",
-  "updated": "2026-12-11 10:56:56",
+  "updated": "2026-12-12 06:49:53",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-11",
-      "open": 4.68,
-      "high": 5.19,
-      "low": 4.47,
-      "close": 5.17,
-      "volume": 17376800
-    },
     {
       "date": "2026-06-12",
       "open": 5.15,
@@ -1019,7 +1011,15 @@
       "high": 3.03,
       "low": 2.55,
       "close": 2.97,
-      "volume": 24453400
+      "volume": 24540100
+    },
+    {
+      "date": "2026-12-11",
+      "open": 2.97,
+      "high": 3.125,
+      "low": 2.82,
+      "close": 2.98,
+      "volume": 15222700
     }
   ]
 }

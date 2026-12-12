@@ -1,18 +1,10 @@
 {
   "ticker": "CHPT",
-  "updated": "2026-12-11 10:56:59",
+  "updated": "2026-12-12 06:49:56",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-11",
-      "open": 6.44,
-      "high": 6.59,
-      "low": 6.28,
-      "close": 6.58,
-      "volume": 376600
-    },
     {
       "date": "2026-06-12",
       "open": 6.61,
@@ -1020,6 +1012,14 @@
       "low": 7.74,
       "close": 8.02,
       "volume": 1188900
+    },
+    {
+      "date": "2026-12-11",
+      "open": 8.02,
+      "high": 8.41,
+      "low": 7.866,
+      "close": 8.37,
+      "volume": 1473000
     }
   ]
 }
