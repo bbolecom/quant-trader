@@ -1,6 +1,6 @@
 {
   "ticker": "VSEC",
-  "updated": "2026-12-15 11:03:40",
+  "updated": "2026-12-15 15:26:23",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 183.75,
       "close": 186.03,
       "volume": 632100
+    },
+    {
+      "date": "2026-12-15",
+      "open": 187.06,
+      "high": 189.475,
+      "low": 185.01,
+      "close": 186.0,
+      "volume": 53813
     }
   ]
 }

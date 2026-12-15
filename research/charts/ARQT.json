@@ -1,6 +1,6 @@
 {
   "ticker": "ARQT",
-  "updated": "2026-12-15 11:03:41",
+  "updated": "2026-12-15 15:26:24",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 31.49,
       "close": 32.06,
       "volume": 1431200
+    },
+    {
+      "date": "2026-12-15",
+      "open": 32.0,
+      "high": 32.57,
+      "low": 31.965,
+      "close": 32.32,
+      "volume": 247657
     }
   ]
 }

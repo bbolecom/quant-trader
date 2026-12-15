@@ -1,6 +1,6 @@
 {
   "ticker": "BW",
-  "updated": "2026-12-15 11:03:50",
+  "updated": "2026-12-15 15:28:05",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 3.75,
       "close": 3.88,
       "volume": 3583500
+    },
+    {
+      "date": "2026-12-15",
+      "open": 3.85,
+      "high": 4.05,
+      "low": 3.85,
+      "close": 3.945,
+      "volume": 635146
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "FROG",
-  "updated": "2026-12-15 11:03:55",
+  "updated": "2026-12-15 15:26:44",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 102.8,
       "close": 104.28,
       "volume": 2387700
+    },
+    {
+      "date": "2026-12-15",
+      "open": 106.0,
+      "high": 106.095,
+      "low": 101.6,
+      "close": 104.255,
+      "volume": 297136
     }
   ]
 }

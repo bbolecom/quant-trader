@@ -1,6 +1,6 @@
 {
   "ticker": "FER",
-  "updated": "2026-12-15 11:03:55",
+  "updated": "2026-12-15 15:26:44",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 60.79,
       "close": 61.35,
       "volume": 3605000
+    },
+    {
+      "date": "2026-12-15",
+      "open": 61.35,
+      "high": 61.78,
+      "low": 61.33,
+      "close": 61.48,
+      "volume": 385680
     }
   ]
 }

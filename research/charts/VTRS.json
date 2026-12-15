@@ -1,6 +1,6 @@
 {
   "ticker": "VTRS",
-  "updated": "2026-12-15 11:03:54",
+  "updated": "2026-12-15 15:26:43",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 19.13,
       "close": 19.61,
       "volume": 9448700
+    },
+    {
+      "date": "2026-12-15",
+      "open": 19.71,
+      "high": 19.71,
+      "low": 19.38,
+      "close": 19.465,
+      "volume": 749224
     }
   ]
 }

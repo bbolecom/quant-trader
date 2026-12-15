@@ -1,6 +1,6 @@
 {
   "ticker": "QCOM",
-  "updated": "2026-12-15 11:03:54",
+  "updated": "2026-12-15 15:28:00",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 148.28,
       "close": 148.35,
       "volume": 8965100
+    },
+    {
+      "date": "2026-12-15",
+      "open": 149.89,
+      "high": 151.91,
+      "low": 147.49,
+      "close": 148.125,
+      "volume": 1025945
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "SITM",
-  "updated": "2026-12-15 11:03:41",
+  "updated": "2026-12-15 15:26:24",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 140.81,
       "close": 141.07,
       "volume": 1086400
+    },
+    {
+      "date": "2026-12-15",
+      "open": 143.41,
+      "high": 147.0,
+      "low": 140.76,
+      "close": 143.54,
+      "volume": 89927
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "COTY",
-  "updated": "2026-12-15 11:03:52",
+  "updated": "2026-12-15 15:28:07",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 3.51,
       "close": 3.79,
       "volume": 7165000
+    },
+    {
+      "date": "2026-12-15",
+      "open": 3.81,
+      "high": 3.8359,
+      "low": 3.645,
+      "close": 3.655,
+      "volume": 669700
     }
   ]
 }

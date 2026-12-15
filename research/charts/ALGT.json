@@ -1,6 +1,6 @@
 {
   "ticker": "ALGT",
-  "updated": "2026-12-15 11:03:40",
+  "updated": "2026-12-15 15:26:22",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 90.42,
       "close": 90.42,
       "volume": 430700
+    },
+    {
+      "date": "2026-12-15",
+      "open": 92.2,
+      "high": 93.915,
+      "low": 89.89,
+      "close": 89.89,
+      "volume": 62952
     }
   ]
 }

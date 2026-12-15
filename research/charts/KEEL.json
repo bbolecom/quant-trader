@@ -1,6 +1,6 @@
 {
   "ticker": "KEEL",
-  "updated": "2026-12-15 11:03:42",
+  "updated": "2026-12-15 15:27:59",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 1.13,
       "close": 1.19,
       "volume": 33554500
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1.22,
+      "high": 1.31,
+      "low": 1.21,
+      "close": 1.26,
+      "volume": 7638624
     }
   ]
 }

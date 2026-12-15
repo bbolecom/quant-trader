@@ -1,6 +1,6 @@
 {
   "ticker": "SEZL",
-  "updated": "2026-12-15 11:03:40",
+  "updated": "2026-12-15 15:26:22",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 148.464,
       "close": 150.39,
       "volume": 544600
+    },
+    {
+      "date": "2026-12-15",
+      "open": 152.59,
+      "high": 153.3699,
+      "low": 149.93,
+      "close": 149.93,
+      "volume": 171542
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "SHOP",
-  "updated": "2026-12-15 11:03:40",
+  "updated": "2026-12-15 15:26:22",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 160.19,
       "close": 164.23,
       "volume": 17608700
+    },
+    {
+      "date": "2026-12-15",
+      "open": 166.16,
+      "high": 172.05,
+      "low": 165.7649,
+      "close": 171.32,
+      "volume": 3066963
     }
   ]
 }

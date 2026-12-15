@@ -1,6 +1,6 @@
 {
   "ticker": "NIO",
-  "updated": "2026-12-15 11:03:53",
+  "updated": "2026-12-15 15:28:08",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 2.63,
       "close": 2.76,
       "volume": 92352300
+    },
+    {
+      "date": "2026-12-15",
+      "open": 2.69,
+      "high": 2.69,
+      "low": 2.61,
+      "close": 2.6209,
+      "volume": 16485905
     }
   ]
 }

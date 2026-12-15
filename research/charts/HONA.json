@@ -1,6 +1,6 @@
 {
   "ticker": "HONA",
-  "updated": "2026-12-15 11:03:55",
+  "updated": "2026-12-15 15:26:44",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 158.31,
       "close": 162.15,
       "volume": 2607700
+    },
+    {
+      "date": "2026-12-15",
+      "open": 162.88,
+      "high": 164.82,
+      "low": 162.11,
+      "close": 164.3225,
+      "volume": 300564
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "RXT",
-  "updated": "2026-12-15 11:03:49",
+  "updated": "2026-12-15 15:28:05",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 1.5,
       "close": 1.59,
       "volume": 3286700
+    },
+    {
+      "date": "2026-12-15",
+      "open": 1.61,
+      "high": 1.64,
+      "low": 1.59,
+      "close": 1.595,
+      "volume": 337313
     }
   ]
 }

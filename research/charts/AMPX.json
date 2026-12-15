@@ -1,6 +1,6 @@
 {
   "ticker": "AMPX",
-  "updated": "2026-12-15 11:03:42",
+  "updated": "2026-12-15 15:27:59",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 6.87,
       "close": 6.94,
       "volume": 4088600
+    },
+    {
+      "date": "2026-12-15",
+      "open": 6.95,
+      "high": 7.17,
+      "low": 6.8167,
+      "close": 6.895,
+      "volume": 634072
     }
   ]
 }

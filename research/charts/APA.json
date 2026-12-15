@@ -1,6 +1,6 @@
 {
   "ticker": "APA",
-  "updated": "2026-12-15 11:03:54",
+  "updated": "2026-12-15 15:26:42",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1020,6 +1020,14 @@
       "low": 39.37,
       "close": 39.61,
       "volume": 5076100
+    },
+    {
+      "date": "2026-12-15",
+      "open": 38.87,
+      "high": 39.74,
+      "low": 38.81,
+      "close": 39.1105,
+      "volume": 504388
     }
   ]
 }
