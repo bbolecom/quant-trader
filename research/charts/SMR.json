@@ -1,18 +1,10 @@
 {
   "ticker": "SMR",
-  "updated": "2026-12-12 11:11:44",
+  "updated": "2026-12-15 11:03:45",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-12",
-      "open": 9.795,
-      "high": 10.295,
-      "low": 9.66,
-      "close": 9.89,
-      "volume": 31174400
-    },
     {
       "date": "2026-06-15",
       "open": 10.436,
@@ -1019,7 +1011,15 @@
       "high": 2.885,
       "low": 2.735,
       "close": 2.74,
-      "volume": 36991700
+      "volume": 37045700
+    },
+    {
+      "date": "2026-12-14",
+      "open": 2.77,
+      "high": 2.915,
+      "low": 2.66,
+      "close": 2.78,
+      "volume": 30430000
     }
   ]
 }

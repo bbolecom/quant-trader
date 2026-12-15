@@ -1,26 +1,10 @@
 {
   "ticker": "CRM",
-  "updated": "2026-12-12 11:11:43",
+  "updated": "2026-12-15 11:03:44",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-11",
-      "open": NaN,
-      "high": NaN,
-      "low": NaN,
-      "close": NaN,
-      "volume": 0
-    },
-    {
-      "date": "2026-06-12",
-      "open": 164.74,
-      "high": 166.54,
-      "low": 161.4,
-      "close": 165.89,
-      "volume": 13589400
-    },
     {
       "date": "2026-06-15",
       "open": 166.03,
@@ -1028,6 +1012,14 @@
       "low": 163.75,
       "close": 164.55,
       "volume": 10534000
+    },
+    {
+      "date": "2026-12-14",
+      "open": 166.0,
+      "high": 168.88,
+      "low": 164.09,
+      "close": 164.5,
+      "volume": 7587300
     }
   ]
 }

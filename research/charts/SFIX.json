@@ -1,18 +1,10 @@
 {
   "ticker": "SFIX",
-  "updated": "2026-12-12 11:10:15",
+  "updated": "2026-12-15 11:03:56",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-12",
-      "open": 4.11,
-      "high": 4.17,
-      "low": 3.77,
-      "close": 3.845,
-      "volume": 3556700
-    },
     {
       "date": "2026-06-15",
       "open": 3.89,
@@ -1019,7 +1011,15 @@
       "high": 3.485,
       "low": 2.55,
       "close": 3.45,
-      "volume": 26897900
+      "volume": 26958800
+    },
+    {
+      "date": "2026-12-14",
+      "open": 3.48,
+      "high": 3.66,
+      "low": 3.02,
+      "close": 3.18,
+      "volume": 7599000
     }
   ]
 }

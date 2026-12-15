@@ -1,18 +1,10 @@
 {
   "ticker": "AFRM",
-  "updated": "2026-12-12 11:10:15",
+  "updated": "2026-12-15 11:03:57",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-12",
-      "open": 66.81,
-      "high": 67.5,
-      "low": 64.12,
-      "close": 66.17,
-      "volume": 3024800
-    },
     {
       "date": "2026-06-15",
       "open": 69.0,
@@ -1020,6 +1012,14 @@
       "low": 62.463,
       "close": 66.17,
       "volume": 9494500
+    },
+    {
+      "date": "2026-12-14",
+      "open": 67.42,
+      "high": 68.26,
+      "low": 63.83,
+      "close": 64.59,
+      "volume": 4329400
     }
   ]
 }
