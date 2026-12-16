@@ -1,18 +1,10 @@
 {
   "ticker": "PCG",
-  "updated": "2026-12-15 15:26:45",
+  "updated": "2026-12-16 06:50:47",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-15",
-      "open": 16.71,
-      "high": 16.97,
-      "low": 16.35,
-      "close": 16.58,
-      "volume": 21604100
-    },
     {
       "date": "2026-06-16",
       "open": 16.61,
@@ -1024,10 +1016,10 @@
     {
       "date": "2026-12-15",
       "open": 14.47,
-      "high": 14.82,
+      "high": 14.98,
       "low": 14.44,
-      "close": 14.65,
-      "volume": 4859426
+      "close": NaN,
+      "volume": 44422561
     }
   ]
 }

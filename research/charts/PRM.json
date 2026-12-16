@@ -1,18 +1,10 @@
 {
   "ticker": "PRM",
-  "updated": "2026-12-15 15:26:45",
+  "updated": "2026-12-16 06:50:47",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-15",
-      "open": 35.9,
-      "high": 36.42,
-      "low": 35.34,
-      "close": 36.36,
-      "volume": 1419700
-    },
     {
       "date": "2026-06-16",
       "open": 36.41,
@@ -1025,9 +1017,9 @@
       "date": "2026-12-15",
       "open": 31.17,
       "high": 32.065,
-      "low": 31.08,
-      "close": 31.39,
-      "volume": 929090
+      "low": 29.67,
+      "close": NaN,
+      "volume": 28852277
     }
   ]
 }

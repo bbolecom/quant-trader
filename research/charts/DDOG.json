@@ -1,18 +1,10 @@
 {
   "ticker": "DDOG",
-  "updated": "2026-12-15 15:26:45",
+  "updated": "2026-12-16 06:50:46",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-15",
-      "open": 236.0,
-      "high": 238.67,
-      "low": 228.25,
-      "close": 233.09,
-      "volume": 5812800
-    },
     {
       "date": "2026-06-16",
       "open": 233.225,
@@ -1024,10 +1016,10 @@
     {
       "date": "2026-12-15",
       "open": 178.35,
-      "high": 179.75,
+      "high": 190.4699,
       "low": 172.5755,
-      "close": 178.015,
-      "volume": 876078
+      "close": NaN,
+      "volume": 6826655
     }
   ]
 }

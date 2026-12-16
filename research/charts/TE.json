@@ -1,18 +1,10 @@
 {
   "ticker": "TE",
-  "updated": "2026-12-15 15:28:07",
+  "updated": "2026-12-16 06:50:45",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-15",
-      "open": 9.085,
-      "high": 9.565,
-      "low": 8.57,
-      "close": 8.92,
-      "volume": 31049000
-    },
     {
       "date": "2026-06-16",
       "open": 8.79,
@@ -1019,15 +1011,15 @@
       "high": 1.198,
       "low": 1.01,
       "close": 1.02,
-      "volume": 19400500
+      "volume": 19527800
     },
     {
       "date": "2026-12-15",
       "open": 1.02,
       "high": 1.09,
-      "low": 1.013,
-      "close": 1.045,
-      "volume": 4774895
+      "low": 0.9839,
+      "close": NaN,
+      "volume": 14342227
     }
   ]
 }

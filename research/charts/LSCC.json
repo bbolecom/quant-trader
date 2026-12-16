@@ -1,18 +1,10 @@
 {
   "ticker": "LSCC",
-  "updated": "2026-12-15 15:26:23",
+  "updated": "2026-12-16 06:50:46",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-15",
-      "open": 151.68,
-      "high": 152.47,
-      "low": 147.39,
-      "close": 148.97,
-      "volume": 1639700
-    },
     {
       "date": "2026-06-16",
       "open": 147.68,
@@ -1024,10 +1016,10 @@
     {
       "date": "2026-12-15",
       "open": 157.43,
-      "high": 160.626,
+      "high": 161.65,
       "low": 155.27,
-      "close": 157.7575,
-      "volume": 759478
+      "close": NaN,
+      "volume": 4650899
     }
   ]
 }

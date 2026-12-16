@@ -1,18 +1,10 @@
 {
   "ticker": "TSLA",
-  "updated": "2026-12-15 15:26:46",
+  "updated": "2026-12-16 06:50:47",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-15",
-      "open": 412.37,
-      "high": 416.0,
-      "low": 407.1,
-      "close": 411.15,
-      "volume": 45620500
-    },
     {
       "date": "2026-06-16",
       "open": 404.11,
@@ -1019,15 +1011,15 @@
       "high": 370.58,
       "low": 349.03,
       "close": 362.57,
-      "volume": 44043600
+      "volume": 44125600
     },
     {
       "date": "2026-12-15",
       "open": 375.72,
       "high": 379.02,
-      "low": 369.6,
-      "close": 371.365,
-      "volume": 12536577
+      "low": 365.65,
+      "close": NaN,
+      "volume": 30930551
     }
   ]
 }

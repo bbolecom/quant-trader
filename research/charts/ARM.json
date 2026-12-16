@@ -1,18 +1,10 @@
 {
   "ticker": "ARM",
-  "updated": "2026-12-15 15:27:58",
+  "updated": "2026-12-16 06:50:37",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-15",
-      "open": 390.5,
-      "high": 416.174,
-      "low": 369.25,
-      "close": 412.55,
-      "volume": 14035500
-    },
     {
       "date": "2026-06-16",
       "open": 401.0,
@@ -1019,15 +1011,15 @@
       "high": 162.285,
       "low": 151.58,
       "close": 151.9,
-      "volume": 4079700
+      "volume": 4094100
     },
     {
       "date": "2026-12-15",
       "open": 154.21,
       "high": 162.8275,
       "low": 154.16,
-      "close": 160.7313,
-      "volume": 1223858
+      "close": NaN,
+      "volume": 4457345
     }
   ]
 }

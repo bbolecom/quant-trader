@@ -1,18 +1,10 @@
 {
   "ticker": "CBRS",
-  "updated": "2026-12-15 15:27:58",
+  "updated": "2026-12-16 06:50:37",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-15",
-      "open": 224.3,
-      "high": 224.8,
-      "low": 211.0,
-      "close": 218.03,
-      "volume": 5061500
-    },
     {
       "date": "2026-06-16",
       "open": 218.5,
@@ -1024,10 +1016,10 @@
     {
       "date": "2026-12-15",
       "open": 103.854,
-      "high": 111.87,
+      "high": 113.55,
       "low": 103.854,
-      "close": 107.13,
-      "volume": 2813018
+      "close": NaN,
+      "volume": 9824822
     }
   ]
 }

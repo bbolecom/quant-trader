@@ -1,18 +1,10 @@
 {
   "ticker": "SNOW",
-  "updated": "2026-12-15 15:26:46",
+  "updated": "2026-12-16 06:50:47",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-15",
-      "open": 236.3,
-      "high": 244.63,
-      "low": 230.02,
-      "close": 240.78,
-      "volume": 5917500
-    },
     {
       "date": "2026-06-16",
       "open": 240.0,
@@ -1026,8 +1018,8 @@
       "open": 284.43,
       "high": 286.66,
       "low": 275.03,
-      "close": 277.365,
-      "volume": 641922
+      "close": NaN,
+      "volume": 4317462
     }
   ]
 }

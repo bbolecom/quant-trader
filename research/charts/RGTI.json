@@ -1,18 +1,10 @@
 {
   "ticker": "RGTI",
-  "updated": "2026-12-15 15:28:07",
+  "updated": "2026-12-16 06:50:45",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-15",
-      "open": 22.47,
-      "high": 23.565,
-      "low": 22.14,
-      "close": 22.7,
-      "volume": 44900900
-    },
     {
       "date": "2026-06-16",
       "open": 22.05,
@@ -1019,15 +1011,15 @@
       "high": 10.69,
       "low": 9.835,
       "close": 9.98,
-      "volume": 18052300
+      "volume": 18077600
     },
     {
       "date": "2026-12-15",
       "open": 9.93,
-      "high": 10.3,
+      "high": 10.78,
       "low": 9.84,
-      "close": 10.03,
-      "volume": 3374862
+      "close": NaN,
+      "volume": 19153605
     }
   ]
 }

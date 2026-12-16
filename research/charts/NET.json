@@ -1,18 +1,10 @@
 {
   "ticker": "NET",
-  "updated": "2026-12-15 15:27:58",
+  "updated": "2026-12-16 06:50:37",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-15",
-      "open": 229.345,
-      "high": 239.0,
-      "low": 227.045,
-      "close": 235.71,
-      "volume": 3359300
-    },
     {
       "date": "2026-06-16",
       "open": 233.74,
@@ -1019,15 +1011,15 @@
       "high": 335.593,
       "low": 311.44,
       "close": 311.54,
-      "volume": 7628000
+      "volume": 7731000
     },
     {
       "date": "2026-12-15",
       "open": 330.3,
-      "high": 335.39,
+      "high": 349.76,
       "low": 313.37,
-      "close": 334.6201,
-      "volume": 3961844
+      "close": NaN,
+      "volume": 12162777
     }
   ]
 }

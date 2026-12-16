@@ -1,18 +1,10 @@
 {
   "ticker": "PLUG",
-  "updated": "2026-12-15 15:28:01",
+  "updated": "2026-12-16 06:50:40",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-15",
-      "open": 2.89,
-      "high": 2.98,
-      "low": 2.78,
-      "close": 2.8,
-      "volume": 39698600
-    },
     {
       "date": "2026-06-16",
       "open": 2.74,
@@ -1019,15 +1011,15 @@
       "high": 1.09,
       "low": 1.0,
       "close": 1.04,
-      "volume": 51626800
+      "volume": 51705400
     },
     {
       "date": "2026-12-15",
       "open": 1.04,
       "high": 1.06,
-      "low": 1.01,
-      "close": 1.0398,
-      "volume": 16067930
+      "low": 1.0,
+      "close": NaN,
+      "volume": 58155436
     }
   ]
 }

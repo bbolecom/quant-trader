@@ -1,18 +1,10 @@
 {
   "ticker": "AMC",
-  "updated": "2026-12-15 15:28:03",
+  "updated": "2026-12-16 06:50:41",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-15",
-      "open": 2.4,
-      "high": 2.46,
-      "low": 2.25,
-      "close": 2.28,
-      "volume": 40149100
-    },
     {
       "date": "2026-06-16",
       "open": 2.22,
@@ -1019,15 +1011,15 @@
       "high": 3.87,
       "low": 3.68,
       "close": 3.74,
-      "volume": 20366800
+      "volume": 20395700
     },
     {
       "date": "2026-12-15",
       "open": 3.81,
       "high": 3.9199,
-      "low": 3.77,
-      "close": 3.795,
-      "volume": 5134524
+      "low": 3.73,
+      "close": NaN,
+      "volume": 26280806
     }
   ]
 }

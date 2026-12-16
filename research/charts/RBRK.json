@@ -1,18 +1,10 @@
 {
   "ticker": "RBRK",
-  "updated": "2026-12-15 15:27:58",
+  "updated": "2026-12-16 06:50:37",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-15",
-      "open": 69.54,
-      "high": 70.46,
-      "low": 67.0,
-      "close": 69.79,
-      "volume": 3829400
-    },
     {
       "date": "2026-06-16",
       "open": 69.5,
@@ -1024,10 +1016,10 @@
     {
       "date": "2026-12-15",
       "open": 102.25,
-      "high": 105.46,
+      "high": 109.9137,
       "low": 98.5406,
-      "close": 105.46,
-      "volume": 508819
+      "close": NaN,
+      "volume": 3978024
     }
   ]
 }
