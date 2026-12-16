@@ -1,18 +1,10 @@
 {
   "ticker": "PDD",
-  "updated": "2026-12-16 09:30:27",
+  "updated": "2026-12-16 21:58:50",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-16",
-      "open": 82.2,
-      "high": 82.34,
-      "low": 80.82,
-      "close": 81.59,
-      "volume": 7925600
-    },
     {
       "date": "2026-06-17",
       "open": 81.07,
@@ -1018,8 +1010,16 @@
       "open": 86.68,
       "high": 88.32,
       "low": 86.19,
-      "close": NaN,
-      "volume": 8281374
+      "close": 87.45,
+      "volume": 8313300
+    },
+    {
+      "date": "2026-12-16",
+      "open": 87.1,
+      "high": 87.2048,
+      "low": 86.255,
+      "close": 86.53,
+      "volume": 4648275
     }
   ]
 }

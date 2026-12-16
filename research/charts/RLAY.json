@@ -1,18 +1,10 @@
 {
   "ticker": "RLAY",
-  "updated": "2026-12-16 09:30:26",
+  "updated": "2026-12-16 21:58:49",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-16",
-      "open": 14.99,
-      "high": 15.28,
-      "low": 14.775,
-      "close": 15.05,
-      "volume": 2338400
-    },
     {
       "date": "2026-06-17",
       "open": 15.2,
@@ -1017,9 +1009,17 @@
       "date": "2026-12-15",
       "open": 21.5,
       "high": 23.12,
-      "low": 21.43,
-      "close": NaN,
-      "volume": 13254044
+      "low": 21.385,
+      "close": 22.81,
+      "volume": 13254600
+    },
+    {
+      "date": "2026-12-16",
+      "open": 22.54,
+      "high": 23.685,
+      "low": 22.01,
+      "close": 23.56,
+      "volume": 6755391
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "ticker": "VERA",
-  "updated": "2026-12-16 09:31:25",
+  "updated": "2026-12-16 21:58:43",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-16",
-      "open": 34.365,
-      "high": 34.7,
-      "low": 32.945,
-      "close": 33.67,
-      "volume": 1533300
-    },
     {
       "date": "2026-06-17",
       "open": 33.96,
@@ -1018,8 +1010,16 @@
       "open": 29.13,
       "high": 30.22,
       "low": 28.655,
-      "close": NaN,
-      "volume": 1287506
+      "close": 29.73,
+      "volume": 1287600
+    },
+    {
+      "date": "2026-12-16",
+      "open": 29.59,
+      "high": 30.63,
+      "low": 28.78,
+      "close": 30.52,
+      "volume": 2010174
     }
   ]
 }

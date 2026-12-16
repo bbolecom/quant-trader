@@ -1,18 +1,10 @@
 {
   "ticker": "TIGR",
-  "updated": "2026-12-16 09:31:24",
+  "updated": "2026-12-16 21:58:39",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-16",
-      "open": 4.73,
-      "high": 4.825,
-      "low": 4.645,
-      "close": 4.65,
-      "volume": 2610600
-    },
     {
       "date": "2026-06-17",
       "open": 4.675,
@@ -1016,10 +1008,18 @@
     {
       "date": "2026-12-15",
       "open": 4.5,
-      "high": 4.5599,
+      "high": 4.56,
       "low": 4.42,
-      "close": NaN,
-      "volume": 1762703
+      "close": 4.43,
+      "volume": 1770500
+    },
+    {
+      "date": "2026-12-16",
+      "open": 4.46,
+      "high": 4.4683,
+      "low": 4.34,
+      "close": 4.4,
+      "volume": 1247646
     }
   ]
 }

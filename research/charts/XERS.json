@@ -1,18 +1,10 @@
 {
   "ticker": "XERS",
-  "updated": "2026-12-16 09:31:21",
+  "updated": "2026-12-16 21:58:29",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-16",
-      "open": 6.89,
-      "high": 6.93,
-      "low": 6.83,
-      "close": 6.9,
-      "volume": 1471600
-    },
     {
       "date": "2026-06-17",
       "open": 6.9,
@@ -1018,8 +1010,16 @@
       "open": 19.34,
       "high": 20.5,
       "low": 19.21,
-      "close": NaN,
-      "volume": 4193750
+      "close": 20.24,
+      "volume": 4203400
+    },
+    {
+      "date": "2026-12-16",
+      "open": 20.23,
+      "high": 20.42,
+      "low": 19.905,
+      "close": 20.08,
+      "volume": 1927178
     }
   ]
 }

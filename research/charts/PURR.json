@@ -1,18 +1,10 @@
 {
   "ticker": "PURR",
-  "updated": "2026-12-16 09:31:20",
+  "updated": "2026-12-16 21:58:28",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-16",
-      "open": 10.332,
-      "high": 10.98,
-      "low": 9.87,
-      "close": 10.04,
-      "volume": 26484600
-    },
     {
       "date": "2026-06-17",
       "open": 9.92,
@@ -1015,11 +1007,19 @@
     },
     {
       "date": "2026-12-15",
-      "open": 7.39,
-      "high": 7.8099,
+      "open": 7.37,
+      "high": 7.81,
       "low": 7.37,
-      "close": NaN,
-      "volume": 9410658
+      "close": 7.61,
+      "volume": 9482600
+    },
+    {
+      "date": "2026-12-16",
+      "open": 7.555,
+      "high": 7.665,
+      "low": 7.305,
+      "close": 7.61,
+      "volume": 15267551
     }
   ]
 }

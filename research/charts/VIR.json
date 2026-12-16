@@ -1,18 +1,10 @@
 {
   "ticker": "VIR",
-  "updated": "2026-12-16 09:31:25",
+  "updated": "2026-12-16 21:58:41",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-16",
-      "open": 8.62,
-      "high": 8.73,
-      "low": 8.49,
-      "close": 8.61,
-      "volume": 1377900
-    },
     {
       "date": "2026-06-17",
       "open": 8.68,
@@ -1018,8 +1010,16 @@
       "open": 9.92,
       "high": 10.01,
       "low": 9.67,
-      "close": NaN,
-      "volume": 1410061
+      "close": 9.72,
+      "volume": 1410100
+    },
+    {
+      "date": "2026-12-16",
+      "open": 9.81,
+      "high": 9.81,
+      "low": 9.48,
+      "close": 9.58,
+      "volume": 1730526
     }
   ]
 }

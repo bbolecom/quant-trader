@@ -1,18 +1,10 @@
 {
   "ticker": "SPIR",
-  "updated": "2026-12-16 09:31:25",
+  "updated": "2026-12-16 21:58:43",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-16",
-      "open": 18.14,
-      "high": 18.5,
-      "low": 17.12,
-      "close": 17.15,
-      "volume": 1225200
-    },
     {
       "date": "2026-06-17",
       "open": 17.58,
@@ -1016,10 +1008,18 @@
     {
       "date": "2026-12-15",
       "open": 6.76,
-      "high": 6.8753,
-      "low": 6.45,
-      "close": NaN,
-      "volume": 477388
+      "high": 6.875,
+      "low": 6.445,
+      "close": 6.48,
+      "volume": 477600
+    },
+    {
+      "date": "2026-12-16",
+      "open": 6.55,
+      "high": 6.77,
+      "low": 6.3355,
+      "close": 6.73,
+      "volume": 484602
     }
   ]
 }
