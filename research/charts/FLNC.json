@@ -1,6 +1,6 @@
 {
   "ticker": "FLNC",
-  "updated": "2026-12-17 01:48:47",
+  "updated": "2026-12-17 18:45:06",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1015,11 +1015,19 @@
     },
     {
       "date": "2026-12-16",
-      "open": 5.7,
+      "open": 5.69,
       "high": 6.45,
-      "low": 5.481,
-      "close": NaN,
-      "volume": 15900277
+      "low": 5.48,
+      "close": 6.26,
+      "volume": 15945600
+    },
+    {
+      "date": "2026-12-17",
+      "open": 6.43,
+      "high": 6.7,
+      "low": 6.37,
+      "close": 6.405,
+      "volume": 6127470
     }
   ]
 }

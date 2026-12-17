@@ -1,6 +1,6 @@
 {
   "ticker": "JBLU",
-  "updated": "2026-12-17 01:48:51",
+  "updated": "2026-12-17 18:45:10",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1018,8 +1018,16 @@
       "open": 3.32,
       "high": 3.35,
       "low": 3.21,
-      "close": NaN,
-      "volume": 15476766
+      "close": 3.3,
+      "volume": 15527300
+    },
+    {
+      "date": "2026-12-17",
+      "open": 3.28,
+      "high": 3.3578,
+      "low": 3.2641,
+      "close": 3.345,
+      "volume": 8837655
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "GENI",
-  "updated": "2026-12-17 01:48:47",
+  "updated": "2026-12-17 18:45:05",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1018,8 +1018,16 @@
       "open": 5.92,
       "high": 6.085,
       "low": 5.62,
-      "close": NaN,
-      "volume": 7316275
+      "close": 5.8,
+      "volume": 7317100
+    },
+    {
+      "date": "2026-12-17",
+      "open": 5.79,
+      "high": 6.06,
+      "low": 5.77,
+      "close": 6.045,
+      "volume": 2143847
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "ENTG",
-  "updated": "2026-12-17 01:47:42",
+  "updated": "2026-12-17 18:45:13",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1015,11 +1015,19 @@
     },
     {
       "date": "2026-12-16",
-      "open": 142.97,
+      "open": 143.25,
       "high": 152.98,
       "low": 141.47,
-      "close": NaN,
-      "volume": 3693260
+      "close": 151.25,
+      "volume": 3693500
+    },
+    {
+      "date": "2026-12-17",
+      "open": 159.28,
+      "high": 161.09,
+      "low": 157.08,
+      "close": 159.775,
+      "volume": 1283875
     }
   ]
 }

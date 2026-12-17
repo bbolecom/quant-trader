@@ -1,6 +1,6 @@
 {
   "ticker": "STM",
-  "updated": "2026-12-17 01:47:42",
+  "updated": "2026-12-17 18:45:14",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1016,10 +1016,18 @@
     {
       "date": "2026-12-16",
       "open": 43.09,
-      "high": 44.22,
+      "high": 44.23,
       "low": 42.3,
-      "close": NaN,
-      "volume": 14890604
+      "close": 43.84,
+      "volume": 15155100
+    },
+    {
+      "date": "2026-12-17",
+      "open": 45.68,
+      "high": 46.495,
+      "low": 45.52,
+      "close": 46.41,
+      "volume": 6629088
     }
   ]
 }

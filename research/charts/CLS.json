@@ -1,6 +1,6 @@
 {
   "ticker": "CLS",
-  "updated": "2026-12-17 01:47:41",
+  "updated": "2026-12-17 18:45:13",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1018,8 +1018,16 @@
       "open": 219.53,
       "high": 230.52,
       "low": 215.5,
-      "close": NaN,
-      "volume": 3483940
+      "close": 230.11,
+      "volume": 3538200
+    },
+    {
+      "date": "2026-12-17",
+      "open": 241.0,
+      "high": 243.0,
+      "low": 235.5545,
+      "close": 239.29,
+      "volume": 1755075
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "PVLA",
-  "updated": "2026-12-17 01:48:47",
+  "updated": "2026-12-17 18:45:06",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1018,8 +1018,16 @@
       "open": 176.66,
       "high": 181.58,
       "low": 172.86,
-      "close": NaN,
-      "volume": 438485
+      "close": 181.2,
+      "volume": 438500
+    },
+    {
+      "date": "2026-12-17",
+      "open": 184.69,
+      "high": 190.0,
+      "low": 177.43,
+      "close": 186.625,
+      "volume": 178937
     }
   ]
 }

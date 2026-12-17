@@ -1,6 +1,6 @@
 {
   "ticker": "TSEM",
-  "updated": "2026-12-17 01:47:42",
+  "updated": "2026-12-17 18:45:14",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1017,9 +1017,17 @@
       "date": "2026-12-16",
       "open": 132.3,
       "high": 139.34,
-      "low": 130.1156,
-      "close": NaN,
-      "volume": 3189841
+      "low": 130.12,
+      "close": 137.1,
+      "volume": 3190900
+    },
+    {
+      "date": "2026-12-17",
+      "open": 144.89,
+      "high": 150.1824,
+      "low": 144.89,
+      "close": 150.05,
+      "volume": 1168782
     }
   ]
 }

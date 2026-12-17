@@ -1,6 +1,6 @@
 {
   "ticker": "SKHY",
-  "updated": "2026-12-17 01:47:43",
+  "updated": "2026-12-17 18:45:14",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -897,9 +897,17 @@
       "date": "2026-12-16",
       "open": 124.28,
       "high": 129.63,
-      "low": 123.37,
-      "close": NaN,
-      "volume": 17092726
+      "low": 123.3,
+      "close": 128.35,
+      "volume": 17184900
+    },
+    {
+      "date": "2026-12-17",
+      "open": 131.375,
+      "high": 135.43,
+      "low": 130.98,
+      "close": 134.745,
+      "volume": 9205398
     }
   ]
 }

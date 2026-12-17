@@ -1,6 +1,6 @@
 {
   "ticker": "NTRA",
-  "updated": "2026-12-17 01:47:43",
+  "updated": "2026-12-17 18:45:14",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1018,8 +1018,16 @@
       "open": 300.56,
       "high": 326.53,
       "low": 299.31,
-      "close": NaN,
-      "volume": 2246547
+      "close": 326.09,
+      "volume": 2246700
+    },
+    {
+      "date": "2026-12-17",
+      "open": 334.3,
+      "high": 338.61,
+      "low": 325.365,
+      "close": 327.49,
+      "volume": 1088380
     }
   ]
 }

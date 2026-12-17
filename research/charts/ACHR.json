@@ -1,6 +1,6 @@
 {
   "ticker": "ACHR",
-  "updated": "2026-12-17 01:48:50",
+  "updated": "2026-12-17 18:45:09",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1016,10 +1016,18 @@
     {
       "date": "2026-12-16",
       "open": 2.75,
-      "high": 2.7692,
+      "high": 2.769,
       "low": 2.57,
-      "close": NaN,
-      "volume": 23638978
+      "close": 2.62,
+      "volume": 23698500
+    },
+    {
+      "date": "2026-12-17",
+      "open": 2.7,
+      "high": 2.76,
+      "low": 2.63,
+      "close": 2.65,
+      "volume": 13061853
     }
   ]
 }

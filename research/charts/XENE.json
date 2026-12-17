@@ -1,6 +1,6 @@
 {
   "ticker": "XENE",
-  "updated": "2026-12-17 01:47:40",
+  "updated": "2026-12-17 18:45:13",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1018,8 +1018,16 @@
       "open": 53.45,
       "high": 55.44,
       "low": 51.16,
-      "close": NaN,
-      "volume": 10335373
+      "close": 52.86,
+      "volume": 10337500
+    },
+    {
+      "date": "2026-12-17",
+      "open": 54.42,
+      "high": 56.4,
+      "low": 53.705,
+      "close": 55.47,
+      "volume": 1938774
     }
   ]
 }

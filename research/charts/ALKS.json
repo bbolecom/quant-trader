@@ -1,6 +1,6 @@
 {
   "ticker": "ALKS",
-  "updated": "2026-12-17 01:48:52",
+  "updated": "2026-12-17 18:45:13",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1015,11 +1015,19 @@
     },
     {
       "date": "2026-12-16",
-      "open": 61.0,
-      "high": 69.015,
-      "low": 60.5,
-      "close": NaN,
-      "volume": 11710783
+      "open": 61.25,
+      "high": 69.02,
+      "low": 60.48,
+      "close": 67.91,
+      "volume": 11739300
+    },
+    {
+      "date": "2026-12-17",
+      "open": 68.345,
+      "high": 69.49,
+      "low": 67.39,
+      "close": 68.97,
+      "volume": 1857132
     }
   ]
 }

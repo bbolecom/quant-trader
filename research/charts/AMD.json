@@ -1,6 +1,6 @@
 {
   "ticker": "AMD",
-  "updated": "2026-12-17 01:47:43",
+  "updated": "2026-12-17 18:45:14",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1015,11 +1015,19 @@
     },
     {
       "date": "2026-12-16",
-      "open": 444.705,
+      "open": 444.71,
       "high": 460.44,
       "low": 429.73,
-      "close": NaN,
-      "volume": 30016085
+      "close": 454.45,
+      "volume": 30110600
+    },
+    {
+      "date": "2026-12-17",
+      "open": 473.09,
+      "high": 501.74,
+      "low": 471.96,
+      "close": 500.515,
+      "volume": 17237141
     }
   ]
 }

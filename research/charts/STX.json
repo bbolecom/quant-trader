@@ -1,6 +1,6 @@
 {
   "ticker": "STX",
-  "updated": "2026-12-17 01:47:42",
+  "updated": "2026-12-17 18:45:14",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1015,11 +1015,19 @@
     },
     {
       "date": "2026-12-16",
-      "open": 548.64,
+      "open": 549.0,
       "high": 569.75,
       "low": 537.72,
-      "close": NaN,
-      "volume": 4169072
+      "close": 567.56,
+      "volume": 4173200
+    },
+    {
+      "date": "2026-12-17",
+      "open": 605.5,
+      "high": 626.71,
+      "low": 604.37,
+      "close": 624.365,
+      "volume": 2936004
     }
   ]
 }

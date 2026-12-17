@@ -1,6 +1,6 @@
 {
   "ticker": "LMND",
-  "updated": "2026-12-17 01:48:47",
+  "updated": "2026-12-17 18:45:05",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1017,9 +1017,17 @@
       "date": "2026-12-16",
       "open": 38.42,
       "high": 40.6,
-      "low": 37.92,
-      "close": NaN,
-      "volume": 1910155
+      "low": 37.88,
+      "close": 40.15,
+      "volume": 1910300
+    },
+    {
+      "date": "2026-12-17",
+      "open": 40.935,
+      "high": 42.29,
+      "low": 40.725,
+      "close": 41.665,
+      "volume": 555859
     }
   ]
 }
