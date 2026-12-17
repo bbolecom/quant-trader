@@ -1,18 +1,10 @@
 {
   "ticker": "KOD",
-  "updated": "2026-12-17 18:45:06",
+  "updated": "2026-12-17 22:31:09",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-17",
-      "open": 33.11,
-      "high": 37.02,
-      "low": 32.85,
-      "close": 35.71,
-      "volume": 886000
-    },
     {
       "date": "2026-06-18",
       "open": 36.8,
@@ -1026,8 +1018,8 @@
       "open": 143.91,
       "high": 146.08,
       "low": 131.3023,
-      "close": 135.47,
-      "volume": 1888924
+      "close": 134.4,
+      "volume": 3380849
     }
   ]
 }

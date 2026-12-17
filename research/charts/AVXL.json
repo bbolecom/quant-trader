@@ -1,18 +1,10 @@
 {
   "ticker": "AVXL",
-  "updated": "2026-12-17 18:45:09",
+  "updated": "2026-12-17 22:31:13",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-17",
-      "open": 2.6,
-      "high": 2.765,
-      "low": 2.555,
-      "close": 2.67,
-      "volume": 1478000
-    },
     {
       "date": "2026-06-18",
       "open": 2.73,
@@ -1026,8 +1018,8 @@
       "open": 0.54,
       "high": 0.6088,
       "low": 0.53,
-      "close": 0.6004,
-      "volume": 2663009
+      "close": 0.5786,
+      "volume": 3231777
     }
   ]
 }

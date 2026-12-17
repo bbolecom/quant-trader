@@ -1,18 +1,10 @@
 {
   "ticker": "PVLA",
-  "updated": "2026-12-17 18:45:06",
+  "updated": "2026-12-17 22:31:09",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-17",
-      "open": 111.08,
-      "high": 115.48,
-      "low": 109.83,
-      "close": 112.63,
-      "volume": 181900
-    },
     {
       "date": "2026-06-18",
       "open": 115.7,
@@ -1026,8 +1018,8 @@
       "open": 184.69,
       "high": 190.0,
       "low": 177.43,
-      "close": 186.625,
-      "volume": 178937
+      "close": 180.87,
+      "volume": 342204
     }
   ]
 }

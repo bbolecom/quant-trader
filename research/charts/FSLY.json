@@ -1,18 +1,10 @@
 {
   "ticker": "FSLY",
-  "updated": "2026-12-17 18:45:05",
+  "updated": "2026-12-17 22:31:08",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-17",
-      "open": 17.56,
-      "high": 18.23,
-      "low": 17.245,
-      "close": 17.41,
-      "volume": 4644500
-    },
     {
       "date": "2026-06-18",
       "open": 17.575,
@@ -1019,15 +1011,15 @@
       "high": 19.98,
       "low": 19.02,
       "close": 19.68,
-      "volume": 3921100
+      "volume": 3933700
     },
     {
       "date": "2026-12-17",
       "open": 20.06,
       "high": 20.32,
       "low": 19.31,
-      "close": 19.82,
-      "volume": 2222722
+      "close": 19.86,
+      "volume": 5086243
     }
   ]
 }

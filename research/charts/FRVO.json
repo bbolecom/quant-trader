@@ -1,18 +1,10 @@
 {
   "ticker": "FRVO",
-  "updated": "2026-12-17 18:45:14",
+  "updated": "2026-12-17 22:31:20",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-17",
-      "open": 34.25,
-      "high": 37.43,
-      "low": 34.02,
-      "close": 36.49,
-      "volume": 2254700
-    },
     {
       "date": "2026-06-18",
       "open": 37.18,
@@ -1019,15 +1011,15 @@
       "high": 17.04,
       "low": 14.79,
       "close": 16.55,
-      "volume": 22271000
+      "volume": 22310200
     },
     {
       "date": "2026-12-17",
       "open": 17.25,
-      "high": 18.46,
+      "high": 18.58,
       "low": 16.95,
-      "close": 18.3,
-      "volume": 11590832
+      "close": 18.08,
+      "volume": 20963940
     }
   ]
 }

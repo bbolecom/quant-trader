@@ -1,18 +1,10 @@
 {
   "ticker": "OCUL",
-  "updated": "2026-12-17 18:45:11",
+  "updated": "2026-12-17 22:31:18",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-17",
-      "open": 9.19,
-      "high": 9.745,
-      "low": 8.62,
-      "close": 9.64,
-      "volume": 7404000
-    },
     {
       "date": "2026-06-18",
       "open": 10.0,
@@ -1024,10 +1016,10 @@
     {
       "date": "2026-12-17",
       "open": 5.53,
-      "high": 5.73,
+      "high": 5.82,
       "low": 5.49,
-      "close": 5.69,
-      "volume": 2336684
+      "close": 5.79,
+      "volume": 5132608
     }
   ]
 }
