@@ -1,12 +1,12 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "title": "暴涨暴跌20%事件策略",
   "market": {
-    "SPY": 688.57,
-    "MA20": 719.88,
-    "spy_bull": false,
-    "站上MA20": false,
-    "regime": "逆风(MA20下)"
+    "SPY": 719.14,
+    "MA20": 717.51,
+    "spy_bull": true,
+    "站上MA20": true,
+    "regime": "顺风(MA20上)"
   },
   "config": {
     "threshold_pct": 20.0,

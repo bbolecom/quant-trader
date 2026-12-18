@@ -1,18 +1,10 @@
 {
   "ticker": "SKYD",
-  "updated": "2026-12-17 01:47:30",
+  "updated": "2026-12-18 00:38:38",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-17",
-      "open": 10.19,
-      "high": 10.29,
-      "low": 9.91,
-      "close": 9.98,
-      "volume": 9025100
-    },
     {
       "date": "2026-06-18",
       "open": 9.98,
@@ -1018,8 +1010,16 @@
       "open": 7.7,
       "high": 7.93,
       "low": 7.62,
-      "close": NaN,
-      "volume": 29600079
+      "close": 7.64,
+      "volume": 29630700
+    },
+    {
+      "date": "2026-12-17",
+      "open": 7.65,
+      "high": 8.47,
+      "low": 7.62,
+      "close": 8.45,
+      "volume": 40902898
     }
   ]
 }
