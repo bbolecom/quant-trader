@@ -1,6 +1,6 @@
 {
   "ticker": "PS",
-  "updated": "2026-12-18 00:38:38",
+  "updated": "2026-12-18 18:30:43",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1016,10 +1016,18 @@
     {
       "date": "2026-12-17",
       "open": 31.67,
-      "high": 34.895,
+      "high": 34.9,
       "low": 31.67,
       "close": 34.46,
-      "volume": 1335055
+      "volume": 1335300
+    },
+    {
+      "date": "2026-12-18",
+      "open": 34.38,
+      "high": 35.7495,
+      "low": 34.07,
+      "close": 34.76,
+      "volume": 239901
     }
   ]
 }

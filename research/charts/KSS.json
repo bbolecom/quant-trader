@@ -1,6 +1,6 @@
 {
   "ticker": "KSS",
-  "updated": "2026-12-18 00:38:42",
+  "updated": "2026-12-18 18:30:48",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1016,10 +1016,18 @@
     {
       "date": "2026-12-17",
       "open": 21.43,
-      "high": 22.475,
+      "high": 22.48,
       "low": 21.27,
       "close": 22.45,
-      "volume": 2933110
+      "volume": 2933300
+    },
+    {
+      "date": "2026-12-18",
+      "open": 22.32,
+      "high": 23.91,
+      "low": 22.37,
+      "close": 23.53,
+      "volume": 1406428
     }
   ]
 }

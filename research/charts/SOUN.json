@@ -1,6 +1,6 @@
 {
   "ticker": "SOUN",
-  "updated": "2026-12-18 00:38:41",
+  "updated": "2026-12-18 18:30:46",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1019,7 +1019,15 @@
       "high": 2.62,
       "low": 2.44,
       "close": 2.61,
-      "volume": 22616676
+      "volume": 22685800
+    },
+    {
+      "date": "2026-12-18",
+      "open": 2.57,
+      "high": 2.73,
+      "low": 2.57,
+      "close": 2.7,
+      "volume": 12502247
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "WHR",
-  "updated": "2026-12-18 00:38:38",
+  "updated": "2026-12-18 18:30:43",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1017,9 +1017,17 @@
       "date": "2026-12-17",
       "open": 20.1,
       "high": 22.32,
-      "low": 20.115,
+      "low": 20.08,
       "close": 22.29,
-      "volume": 4907837
+      "volume": 4910100
+    },
+    {
+      "date": "2026-12-18",
+      "open": 22.0,
+      "high": 22.58,
+      "low": 21.49,
+      "close": 22.42,
+      "volume": 2161883
     }
   ]
 }

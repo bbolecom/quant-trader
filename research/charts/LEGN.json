@@ -1,6 +1,6 @@
 {
   "ticker": "LEGN",
-  "updated": "2026-12-18 00:38:38",
+  "updated": "2026-12-18 18:30:43",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1017,9 +1017,17 @@
       "date": "2026-12-17",
       "open": 17.02,
       "high": 18.57,
-      "low": 16.9,
+      "low": 16.89,
       "close": 18.07,
-      "volume": 3155586
+      "volume": 3155600
+    },
+    {
+      "date": "2026-12-18",
+      "open": 17.99,
+      "high": 21.45,
+      "low": 17.88,
+      "close": 20.29,
+      "volume": 5483131
     }
   ]
 }

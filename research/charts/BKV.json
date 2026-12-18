@@ -1,6 +1,6 @@
 {
   "ticker": "BKV",
-  "updated": "2026-12-18 00:38:38",
+  "updated": "2026-12-18 18:30:43",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1019,7 +1019,15 @@
       "high": 10.635,
       "low": 9.64,
       "close": 10.59,
-      "volume": 5492032
+      "volume": 5493400
+    },
+    {
+      "date": "2026-12-18",
+      "open": 10.6,
+      "high": 11.17,
+      "low": 10.555,
+      "close": 10.842,
+      "volume": 1791459
     }
   ]
 }

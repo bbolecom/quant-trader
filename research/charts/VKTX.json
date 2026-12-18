@@ -1,6 +1,6 @@
 {
   "ticker": "VKTX",
-  "updated": "2026-12-18 00:38:43",
+  "updated": "2026-12-18 18:30:49",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1019,7 +1019,15 @@
       "high": 40.035,
       "low": 38.795,
       "close": 39.84,
-      "volume": 3549510
+      "volume": 3559300
+    },
+    {
+      "date": "2026-12-18",
+      "open": 39.45,
+      "high": 39.685,
+      "low": 38.01,
+      "close": 38.68,
+      "volume": 2406438
     }
   ]
 }
