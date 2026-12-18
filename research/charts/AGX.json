@@ -1,18 +1,10 @@
 {
   "ticker": "AGX",
-  "updated": "2026-12-18 18:30:52",
+  "updated": "2026-12-18 22:18:48",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-18",
-      "open": 731.95,
-      "high": 746.51,
-      "low": 707.86,
-      "close": 738.85,
-      "volume": 522900
-    },
     {
       "date": "2026-06-22",
       "open": 749.0,
@@ -1026,8 +1018,8 @@
       "open": 340.15,
       "high": 362.87,
       "low": 339.03,
-      "close": 362.21,
-      "volume": 148112
+      "close": 357.69,
+      "volume": 535826
     }
   ]
 }

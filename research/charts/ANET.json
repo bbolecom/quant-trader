@@ -1,18 +1,10 @@
 {
   "ticker": "ANET",
-  "updated": "2026-12-18 18:30:52",
+  "updated": "2026-12-18 22:18:49",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-18",
-      "open": 171.2,
-      "high": 172.0,
-      "low": 167.585,
-      "close": 169.67,
-      "volume": 11130400
-    },
     {
       "date": "2026-06-22",
       "open": 170.11,
@@ -1026,8 +1018,8 @@
       "open": 217.41,
       "high": 229.68,
       "low": 217.41,
-      "close": 227.01,
-      "volume": 5674436
+      "close": 226.2,
+      "volume": 15025483
     }
   ]
 }

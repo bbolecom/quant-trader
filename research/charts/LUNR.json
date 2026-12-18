@@ -1,18 +1,10 @@
 {
   "ticker": "LUNR",
-  "updated": "2026-12-18 18:30:46",
+  "updated": "2026-12-18 22:18:43",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-18",
-      "open": 22.74,
-      "high": 22.896,
-      "low": 21.21,
-      "close": 22.85,
-      "volume": 18739400
-    },
     {
       "date": "2026-06-22",
       "open": 22.47,
@@ -1019,15 +1011,15 @@
       "high": 9.4,
       "low": 9.001,
       "close": 9.37,
-      "volume": 8367900
+      "volume": 8392200
     },
     {
       "date": "2026-12-18",
       "open": 9.122,
-      "high": 10.1433,
+      "high": 10.85,
       "low": 9.07,
-      "close": 10.135,
-      "volume": 4952813
+      "close": 10.82,
+      "volume": 13405719
     }
   ]
 }

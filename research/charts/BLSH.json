@@ -1,18 +1,10 @@
 {
   "ticker": "BLSH",
-  "updated": "2026-12-18 18:30:53",
+  "updated": "2026-12-18 22:18:49",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-18",
-      "open": 24.05,
-      "high": 24.93,
-      "low": 23.495,
-      "close": 24.1,
-      "volume": 3235000
-    },
     {
       "date": "2026-06-22",
       "open": 23.97,
@@ -1024,10 +1016,10 @@
     {
       "date": "2026-12-18",
       "open": 23.16,
-      "high": 24.28,
+      "high": 24.415,
       "low": 23.16,
-      "close": 24.17,
-      "volume": 541069
+      "close": 24.21,
+      "volume": 1687876
     }
   ]
 }

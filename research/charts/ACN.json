@@ -1,18 +1,10 @@
 {
   "ticker": "ACN",
-  "updated": "2026-12-18 18:30:52",
+  "updated": "2026-12-18 22:18:48",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-18",
-      "open": 126.5,
-      "high": 134.7,
-      "low": 125.6,
-      "close": 127.98,
-      "volume": 41744300
-    },
     {
       "date": "2026-06-22",
       "open": 125.0,
@@ -1026,8 +1018,8 @@
       "open": 219.0,
       "high": 227.88,
       "low": 216.32,
-      "close": 224.16,
-      "volume": 3312094
+      "close": 222.15,
+      "volume": 23012653
     }
   ]
 }

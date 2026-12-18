@@ -1,18 +1,10 @@
 {
   "ticker": "KEEL",
-  "updated": "2026-12-18 18:30:44",
+  "updated": "2026-12-18 22:18:40",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-18",
-      "open": 6.28,
-      "high": 6.37,
-      "low": 5.942,
-      "close": 6.29,
-      "volume": 87302100
-    },
     {
       "date": "2026-06-22",
       "open": 6.655,
@@ -1019,15 +1011,15 @@
       "high": 1.519,
       "low": 1.405,
       "close": 1.44,
-      "volume": 22206800
+      "volume": 22233200
     },
     {
       "date": "2026-12-18",
       "open": 1.39,
-      "high": 1.51,
+      "high": 1.53,
       "low": 1.39,
-      "close": 1.505,
-      "volume": 11989858
+      "close": 1.52,
+      "volume": 29085796
     }
   ]
 }

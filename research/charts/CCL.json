@@ -1,18 +1,10 @@
 {
   "ticker": "CCL",
-  "updated": "2026-12-18 18:30:51",
+  "updated": "2026-12-18 22:18:50",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-18",
-      "open": 31.18,
-      "high": 31.3,
-      "low": 30.68,
-      "close": 30.87,
-      "volume": 31480600
-    },
     {
       "date": "2026-06-22",
       "open": 30.76,
@@ -1019,15 +1011,15 @@
       "high": 29.37,
       "low": 28.61,
       "close": 29.34,
-      "volume": 24515200
+      "volume": 24547800
     },
     {
       "date": "2026-12-18",
       "open": 30.1,
-      "high": 31.75,
+      "high": 31.77,
       "low": 29.965,
-      "close": 31.425,
-      "volume": 30403742
+      "close": 31.25,
+      "volume": 75401685
     }
   ]
 }

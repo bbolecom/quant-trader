@@ -1,18 +1,10 @@
 {
   "ticker": "FRHC",
-  "updated": "2026-12-18 18:30:44",
+  "updated": "2026-12-18 22:18:39",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-18",
-      "open": 135.0,
-      "high": 145.0,
-      "low": 135.0,
-      "close": 143.7,
-      "volume": 314600
-    },
     {
       "date": "2026-06-22",
       "open": 141.54,
@@ -1026,8 +1018,8 @@
       "open": 194.18,
       "high": 200.0,
       "low": 189.31,
-      "close": 190.83,
-      "volume": 260909
+      "close": 196.67,
+      "volume": 323554
     }
   ]
 }

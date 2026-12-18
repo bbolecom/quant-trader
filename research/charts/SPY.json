@@ -1,17 +1,17 @@
 {
   "ticker": "SPY",
-  "updated": "2026-12-18 18:30:44",
+  "updated": "2026-12-18 22:18:39",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
     {
       "date": "2026-06-18",
-      "open": 747.76,
-      "high": 748.23,
-      "low": 743.86,
-      "close": 746.74,
-      "volume": 80875700
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 0
     },
     {
       "date": "2026-06-22",
@@ -1019,15 +1019,15 @@
       "high": 719.24,
       "low": 704.86,
       "close": 719.14,
-      "volume": 75666100
+      "volume": 76297100
     },
     {
       "date": "2026-12-18",
       "open": 716.97,
       "high": 728.45,
       "low": 714.7,
-      "close": 726.365,
-      "volume": 48324589
+      "close": 727.39,
+      "volume": 99914002
     }
   ]
 }

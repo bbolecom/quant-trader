@@ -1,18 +1,10 @@
 {
   "ticker": "UPBD",
-  "updated": "2026-12-18 18:30:44",
+  "updated": "2026-12-18 22:18:39",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-18",
-      "open": 17.76,
-      "high": 18.54,
-      "low": 17.68,
-      "close": 18.32,
-      "volume": 1392000
-    },
     {
       "date": "2026-06-22",
       "open": 18.31,
@@ -1026,8 +1018,8 @@
       "open": 32.79,
       "high": 33.185,
       "low": 30.5018,
-      "close": 31.81,
-      "volume": 1050372
+      "close": 31.19,
+      "volume": 3530299
     }
   ]
 }

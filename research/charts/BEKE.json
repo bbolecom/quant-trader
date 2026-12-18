@@ -1,18 +1,10 @@
 {
   "ticker": "BEKE",
-  "updated": "2026-12-18 18:30:52",
+  "updated": "2026-12-18 22:18:48",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-18",
-      "open": 15.17,
-      "high": 15.21,
-      "low": 14.89,
-      "close": 14.91,
-      "volume": 5089200
-    },
     {
       "date": "2026-06-22",
       "open": 14.84,
@@ -1026,8 +1018,8 @@
       "open": 17.85,
       "high": 18.3651,
       "low": 17.84,
-      "close": 18.285,
-      "volume": 1537436
+      "close": 18.1,
+      "volume": 4432838
     }
   ]
 }

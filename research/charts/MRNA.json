@@ -1,18 +1,10 @@
 {
   "ticker": "MRNA",
-  "updated": "2026-12-18 18:30:52",
+  "updated": "2026-12-18 22:18:48",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-18",
-      "open": 63.96,
-      "high": 67.74,
-      "low": 60.73,
-      "close": 63.96,
-      "volume": 24078800
-    },
     {
       "date": "2026-06-22",
       "open": 64.07,
@@ -1019,15 +1011,15 @@
       "high": 282.5,
       "low": 239.25,
       "close": 242.05,
-      "volume": 37836100
+      "volume": 37892200
     },
     {
       "date": "2026-12-18",
       "open": 242.115,
       "high": 247.88,
       "low": 226.3,
-      "close": 245.89,
-      "volume": 9279337
+      "close": 240.76,
+      "volume": 22292113
     }
   ]
 }
