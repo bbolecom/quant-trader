@@ -1,18 +1,10 @@
 {
   "ticker": "ASTS",
-  "updated": "2026-12-18 18:30:51",
+  "updated": "2026-12-19 00:33:16",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-18",
-      "open": 85.3,
-      "high": 85.7,
-      "low": 77.12,
-      "close": 80.66,
-      "volume": 31679200
-    },
     {
       "date": "2026-06-22",
       "open": 79.664,
@@ -1019,15 +1011,15 @@
       "high": 26.353,
       "low": 24.255,
       "close": 25.96,
-      "volume": 16489400
+      "volume": 16548100
     },
     {
       "date": "2026-12-18",
       "open": 25.22,
-      "high": 26.585,
+      "high": 28.135,
       "low": 25.21,
-      "close": 26.5699,
-      "volume": 7216851
+      "close": 28.12,
+      "volume": 18563280
     }
   ]
 }
