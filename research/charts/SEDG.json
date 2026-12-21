@@ -1,6 +1,6 @@
 {
   "ticker": "SEDG",
-  "updated": "2026-12-19 00:33:08",
+  "updated": "2026-12-21 21:53:38",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1019,7 +1019,15 @@
       "high": 21.95,
       "low": 19.5,
       "close": 21.83,
-      "volume": 4047871
+      "volume": 4047900
+    },
+    {
+      "date": "2026-12-21",
+      "open": 21.7,
+      "high": 22.26,
+      "low": 20.9,
+      "close": 21.58,
+      "volume": 3264062
     }
   ]
 }

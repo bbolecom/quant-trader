@@ -1,6 +1,6 @@
 {
   "ticker": "NCLH",
-  "updated": "2026-12-19 00:31:39",
+  "updated": "2026-12-21 21:53:52",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1019,7 +1019,15 @@
       "high": 19.65,
       "low": 18.42,
       "close": 19.51,
-      "volume": 39128476
+      "volume": 39134500
+    },
+    {
+      "date": "2026-12-21",
+      "open": 19.36,
+      "high": 19.595,
+      "low": 19.23,
+      "close": 19.24,
+      "volume": 14291684
     }
   ]
 }

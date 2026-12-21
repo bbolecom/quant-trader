@@ -1,6 +1,6 @@
 {
   "ticker": "DAN",
-  "updated": "2026-12-19 00:33:08",
+  "updated": "2026-12-21 21:53:38",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1017,9 +1017,17 @@
       "date": "2026-12-18",
       "open": 18.7,
       "high": 20.98,
-      "low": 18.8,
+      "low": 18.7,
       "close": 20.95,
-      "volume": 7563789
+      "volume": 7563800
+    },
+    {
+      "date": "2026-12-21",
+      "open": 20.95,
+      "high": 21.6,
+      "low": 20.965,
+      "close": 21.21,
+      "volume": 2925678
     }
   ]
 }

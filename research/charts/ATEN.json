@@ -1,6 +1,6 @@
 {
   "ticker": "ATEN",
-  "updated": "2026-12-19 00:33:09",
+  "updated": "2026-12-21 21:53:39",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1016,10 +1016,18 @@
     {
       "date": "2026-12-18",
       "open": 40.92,
-      "high": 44.725,
+      "high": 44.73,
       "low": 40.86,
       "close": 44.19,
-      "volume": 7415340
+      "volume": 7416000
+    },
+    {
+      "date": "2026-12-21",
+      "open": 45.2,
+      "high": 45.8,
+      "low": 44.08,
+      "close": 45.69,
+      "volume": 2007228
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "CTVA",
-  "updated": "2026-12-19 00:33:16",
+  "updated": "2026-12-21 21:53:49",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1019,7 +1019,15 @@
       "high": 8.045,
       "low": 7.71,
       "close": 7.73,
-      "volume": 42067719
+      "volume": 42068500
+    },
+    {
+      "date": "2026-12-21",
+      "open": 7.75,
+      "high": 7.89,
+      "low": 7.615,
+      "close": 7.76,
+      "volume": 18410195
     }
   ]
 }

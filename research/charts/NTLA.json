@@ -1,6 +1,6 @@
 {
   "ticker": "NTLA",
-  "updated": "2026-12-19 00:33:15",
+  "updated": "2026-12-21 21:53:47",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1019,7 +1019,15 @@
       "high": 9.94,
       "low": 9.535,
       "close": 9.7,
-      "volume": 4904307
+      "volume": 4906800
+    },
+    {
+      "date": "2026-12-21",
+      "open": 9.73,
+      "high": 9.94,
+      "low": 9.665,
+      "close": 9.69,
+      "volume": 2109089
     }
   ]
 }
