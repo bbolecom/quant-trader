@@ -1,6 +1,6 @@
 {
   "ticker": "COIN",
-  "updated": "2026-12-22 02:55:21",
+  "updated": "2026-12-22 20:05:23",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1027,7 +1027,15 @@
       "high": 98.5,
       "low": 92.43,
       "close": 96.83,
-      "volume": 9068100
+      "volume": 9094200
+    },
+    {
+      "date": "2026-12-22",
+      "open": 96.36,
+      "high": 97.3123,
+      "low": 92.7,
+      "close": 93.76,
+      "volume": 3735982
     }
   ]
 }

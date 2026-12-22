@@ -1,6 +1,6 @@
 {
   "ticker": "META",
-  "updated": "2026-12-22 02:55:10",
+  "updated": "2026-12-22 20:05:12",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1027,7 +1027,15 @@
       "high": 735.88,
       "low": 721.45,
       "close": 722.49,
-      "volume": 14068500
+      "volume": 14087800
+    },
+    {
+      "date": "2026-12-22",
+      "open": 730.045,
+      "high": 735.86,
+      "low": 725.0801,
+      "close": 732.0795,
+      "volume": 7706238
     }
   ]
 }

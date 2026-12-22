@@ -1,6 +1,6 @@
 {
   "ticker": "CSGP",
-  "updated": "2026-12-22 02:55:08",
+  "updated": "2026-12-22 20:05:09",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1027,7 +1027,15 @@
       "high": 33.44,
       "low": 30.45,
       "close": 33.13,
-      "volume": 6182500
+      "volume": 6257600
+    },
+    {
+      "date": "2026-12-22",
+      "open": 33.57,
+      "high": 34.0,
+      "low": 32.12,
+      "close": 32.22,
+      "volume": 2360045
     }
   ]
 }

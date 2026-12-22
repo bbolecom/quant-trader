@@ -1,6 +1,6 @@
 {
   "ticker": "GM",
-  "updated": "2026-12-22 02:55:20",
+  "updated": "2026-12-22 20:05:22",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1027,7 +1027,15 @@
       "high": 92.0,
       "low": 86.38,
       "close": 91.43,
-      "volume": 14123500
+      "volume": 14464500
+    },
+    {
+      "date": "2026-12-22",
+      "open": 91.98,
+      "high": 92.29,
+      "low": 88.88,
+      "close": 89.13,
+      "volume": 3878411
     }
   ]
 }

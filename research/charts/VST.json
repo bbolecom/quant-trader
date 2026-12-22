@@ -1,6 +1,6 @@
 {
   "ticker": "VST",
-  "updated": "2026-12-22 02:55:20",
+  "updated": "2026-12-22 20:05:22",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1027,7 +1027,15 @@
       "high": 150.01,
       "low": 144.51,
       "close": 148.9,
-      "volume": 8877600
+      "volume": 8887800
+    },
+    {
+      "date": "2026-12-22",
+      "open": 147.28,
+      "high": 148.66,
+      "low": 145.8,
+      "close": 147.48,
+      "volume": 2010048
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "RIVN",
-  "updated": "2026-12-22 02:55:19",
+  "updated": "2026-12-22 20:05:22",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1027,7 +1027,15 @@
       "high": 13.955,
       "low": 12.7,
       "close": 13.86,
-      "volume": 45499300
+      "volume": 45577200
+    },
+    {
+      "date": "2026-12-22",
+      "open": 13.67,
+      "high": 13.845,
+      "low": 13.23,
+      "close": 13.235,
+      "volume": 20283155
     }
   ]
 }

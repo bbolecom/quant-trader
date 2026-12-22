@@ -1,6 +1,6 @@
 {
   "ticker": "CLSK",
-  "updated": "2026-12-22 02:55:12",
+  "updated": "2026-12-22 20:05:13",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1027,7 +1027,15 @@
       "high": 5.57,
       "low": 5.09,
       "close": 5.11,
-      "volume": 12468500
+      "volume": 12539800
+    },
+    {
+      "date": "2026-12-22",
+      "open": 4.95,
+      "high": 5.005,
+      "low": 4.645,
+      "close": 4.7499,
+      "volume": 9911263
     }
   ]
 }

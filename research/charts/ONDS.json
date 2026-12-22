@@ -1,6 +1,6 @@
 {
   "ticker": "ONDS",
-  "updated": "2026-12-22 02:55:21",
+  "updated": "2026-12-22 20:05:23",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1027,7 +1027,15 @@
       "high": 5.4,
       "low": 5.05,
       "close": 5.15,
-      "volume": 68099000
+      "volume": 68450600
+    },
+    {
+      "date": "2026-12-22",
+      "open": 5.015,
+      "high": 5.12,
+      "low": 4.725,
+      "close": 4.776,
+      "volume": 31796375
     }
   ]
 }

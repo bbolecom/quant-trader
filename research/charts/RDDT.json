@@ -1,6 +1,6 @@
 {
   "ticker": "RDDT",
-  "updated": "2026-12-22 02:55:21",
+  "updated": "2026-12-22 20:05:23",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1028,6 +1028,14 @@
       "low": 110.11,
       "close": 113.44,
       "volume": 5609100
+    },
+    {
+      "date": "2026-12-22",
+      "open": 111.495,
+      "high": 116.67,
+      "low": 110.38,
+      "close": 112.7,
+      "volume": 2493427
     }
   ]
 }

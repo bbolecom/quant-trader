@@ -1,6 +1,6 @@
 {
   "ticker": "F",
-  "updated": "2026-12-22 02:55:21",
+  "updated": "2026-12-22 20:05:23",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1027,7 +1027,15 @@
       "high": 12.56,
       "low": 11.94,
       "close": 12.5,
-      "volume": 67894500
+      "volume": 67911500
+    },
+    {
+      "date": "2026-12-22",
+      "open": 12.525,
+      "high": 12.59,
+      "low": 12.39,
+      "close": 12.48,
+      "volume": 28526430
     }
   ]
 }

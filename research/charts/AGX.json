@@ -1,6 +1,6 @@
 {
   "ticker": "AGX",
-  "updated": "2026-12-22 02:55:19",
+  "updated": "2026-12-22 20:05:21",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1028,6 +1028,14 @@
       "low": 356.94,
       "close": 380.25,
       "volume": 361000
+    },
+    {
+      "date": "2026-12-22",
+      "open": 376.45,
+      "high": 376.43,
+      "low": 362.2,
+      "close": 366.3201,
+      "volume": 171998
     }
   ]
 }

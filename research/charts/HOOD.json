@@ -1,6 +1,6 @@
 {
   "ticker": "HOOD",
-  "updated": "2026-12-22 02:55:22",
+  "updated": "2026-12-22 20:05:24",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1027,7 +1027,15 @@
       "high": 75.835,
       "low": 72.75,
       "close": 75.05,
-      "volume": 15148000
+      "volume": 15219100
+    },
+    {
+      "date": "2026-12-22",
+      "open": 74.135,
+      "high": 74.95,
+      "low": 73.355,
+      "close": 74.3358,
+      "volume": 7820982
     }
   ]
 }

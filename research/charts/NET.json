@@ -1,6 +1,6 @@
 {
   "ticker": "NET",
-  "updated": "2026-12-22 02:55:20",
+  "updated": "2026-12-22 20:05:22",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1027,7 +1027,15 @@
       "high": 398.0,
       "low": 377.85,
       "close": 398.0,
-      "volume": 4452600
+      "volume": 4472200
+    },
+    {
+      "date": "2026-12-22",
+      "open": 388.73,
+      "high": 395.59,
+      "low": 383.66,
+      "close": 387.64,
+      "volume": 2096168
     }
   ]
 }
