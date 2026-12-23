@@ -1,17 +1,17 @@
 {
   "ticker": "AVGO",
-  "updated": "2026-12-22 20:05:12",
+  "updated": "2026-12-23 00:21:54",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
     {
       "date": "2026-06-22",
-      "open": 413.66,
-      "high": 414.64,
-      "low": 391.91,
-      "close": 392.13,
-      "volume": 26403700
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 0
     },
     {
       "date": "2026-06-23",
@@ -1032,10 +1032,10 @@
     {
       "date": "2026-12-22",
       "open": 384.85,
-      "high": 388.57,
+      "high": 389.63,
       "low": 378.66,
-      "close": 388.07,
-      "volume": 13663181
+      "close": 388.94,
+      "volume": 24454247
     }
   ]
 }

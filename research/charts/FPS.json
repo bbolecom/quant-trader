@@ -1,18 +1,10 @@
 {
   "ticker": "FPS",
-  "updated": "2026-12-22 20:05:21",
+  "updated": "2026-12-23 00:22:05",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-22",
-      "open": 64.5,
-      "high": 66.0,
-      "low": 60.58,
-      "close": 61.84,
-      "volume": 6311000
-    },
     {
       "date": "2026-06-23",
       "open": 56.61,
@@ -1034,8 +1026,8 @@
       "open": 24.36,
       "high": 24.6073,
       "low": 23.255,
-      "close": 23.69,
-      "volume": 3408765
+      "close": 23.56,
+      "volume": 5727207
     }
   ]
 }

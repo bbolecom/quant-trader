@@ -1,18 +1,10 @@
 {
   "ticker": "NOVT",
-  "updated": "2026-12-22 20:05:09",
+  "updated": "2026-12-23 00:21:50",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-22",
-      "open": 156.06,
-      "high": 157.98,
-      "low": 154.52,
-      "close": 155.66,
-      "volume": 536900
-    },
     {
       "date": "2026-06-23",
       "open": 150.2,
@@ -1034,8 +1026,8 @@
       "open": 141.08,
       "high": 142.83,
       "low": 137.3601,
-      "close": 138.0,
-      "volume": 450545
+      "close": 138.48,
+      "volume": 731353
     }
   ]
 }

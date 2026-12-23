@@ -1,0 +1,25 @@
+{
+  "ticker": "IRDM",
+  "updated": "2026-12-23 00:22:08",
+  "period": "6mo",
+  "interval": "1d",
+  "source": "yfinance-live",
+  "bars": [
+    {
+      "date": "2026-09-15",
+      "open": NaN,
+      "high": NaN,
+      "low": NaN,
+      "close": NaN,
+      "volume": 0
+    },
+    {
+      "date": "2026-12-16",
+      "open": 49.4,
+      "high": 49.44,
+      "low": 47.135,
+      "close": 48.46,
+      "volume": 12288372
+    }
+  ]
+}

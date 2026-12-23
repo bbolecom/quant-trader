@@ -1,18 +1,10 @@
 {
   "ticker": "GOOGL",
-  "updated": "2026-12-22 20:05:13",
+  "updated": "2026-12-23 00:21:55",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-22",
-      "open": 357.95,
-      "high": 358.92,
-      "low": 341.72,
-      "close": 349.68,
-      "volume": 52814800
-    },
     {
       "date": "2026-06-23",
       "open": 340.69,
@@ -1034,8 +1026,8 @@
       "open": 287.635,
       "high": 290.17,
       "low": 286.7172,
-      "close": 289.04,
-      "volume": 13147319
+      "close": 289.92,
+      "volume": 21951654
     }
   ]
 }

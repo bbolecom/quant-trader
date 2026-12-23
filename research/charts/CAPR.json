@@ -1,18 +1,10 @@
 {
   "ticker": "CAPR",
-  "updated": "2026-12-22 20:05:18",
+  "updated": "2026-12-23 00:22:02",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-22",
-      "open": 29.5,
-      "high": 30.19,
-      "low": 28.89,
-      "close": 29.34,
-      "volume": 1758600
-    },
     {
       "date": "2026-06-23",
       "open": 28.73,
@@ -1034,8 +1026,8 @@
       "open": 1.42,
       "high": 1.43,
       "low": 1.3328,
-      "close": 1.375,
-      "volume": 1941414
+      "close": 1.36,
+      "volume": 2452901
     }
   ]
 }
