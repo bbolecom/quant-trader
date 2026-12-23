@@ -1,18 +1,10 @@
 {
   "ticker": "QS",
-  "updated": "2026-12-23 19:44:38",
+  "updated": "2026-12-23 23:51:56",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-23",
-      "open": 7.235,
-      "high": 7.72,
-      "low": 7.2,
-      "close": 7.42,
-      "volume": 22407600
-    },
     {
       "date": "2026-06-24",
       "open": 7.39,
@@ -1026,8 +1018,8 @@
       "open": 2.53,
       "high": 2.6,
       "low": 2.5149,
-      "close": 2.5799,
-      "volume": 7426936
+      "close": 2.58,
+      "volume": 9660258
     }
   ]
 }

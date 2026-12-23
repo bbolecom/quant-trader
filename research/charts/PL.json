@@ -1,18 +1,10 @@
 {
   "ticker": "PL",
-  "updated": "2026-12-23 19:44:33",
+  "updated": "2026-12-23 23:51:52",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-23",
-      "open": 27.33,
-      "high": 29.239,
-      "low": 27.33,
-      "close": 28.53,
-      "volume": 12827800
-    },
     {
       "date": "2026-06-24",
       "open": 28.07,
@@ -1026,8 +1018,8 @@
       "open": 13.0,
       "high": 13.29,
       "low": 12.6918,
-      "close": 12.84,
-      "volume": 3910006
+      "close": 12.82,
+      "volume": 6366130
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "ticker": "BBWI",
-  "updated": "2026-12-23 19:44:50",
+  "updated": "2026-12-23 23:52:05",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-23",
-      "open": 19.77,
-      "high": 21.13,
-      "low": 19.4,
-      "close": 20.72,
-      "volume": 6305700
-    },
     {
       "date": "2026-06-24",
       "open": 21.23,
@@ -1026,8 +1018,8 @@
       "open": 13.79,
       "high": 13.83,
       "low": 13.35,
-      "close": 13.555,
-      "volume": 3969660
+      "close": 13.77,
+      "volume": 6838782
     }
   ]
 }

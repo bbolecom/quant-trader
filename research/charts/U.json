@@ -1,18 +1,10 @@
 {
   "ticker": "U",
-  "updated": "2026-12-23 19:44:31",
+  "updated": "2026-12-23 23:51:52",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-23",
-      "open": 26.77,
-      "high": 27.8,
-      "low": 26.65,
-      "close": 27.61,
-      "volume": 9196300
-    },
     {
       "date": "2026-06-24",
       "open": 27.59,
@@ -1026,8 +1018,8 @@
       "open": 52.0,
       "high": 52.52,
       "low": 50.47,
-      "close": 51.6,
-      "volume": 4209628
+      "close": 51.38,
+      "volume": 6783910
     }
   ]
 }

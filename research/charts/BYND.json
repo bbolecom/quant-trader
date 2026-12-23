@@ -1,18 +1,10 @@
 {
   "ticker": "BYND",
-  "updated": "2026-12-23 19:44:40",
+  "updated": "2026-12-23 23:51:58",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-23",
-      "open": 20.58,
-      "high": 21.27,
-      "low": 20.25,
-      "close": 20.34,
-      "volume": 724033
-    },
     {
       "date": "2026-06-24",
       "open": 20.25,
@@ -1025,9 +1017,9 @@
       "date": "2026-12-23",
       "open": 7.0211,
       "high": 7.1,
-      "low": 6.4801,
-      "close": 6.57,
-      "volume": 922108
+      "low": 6.41,
+      "close": 6.43,
+      "volume": 1242701
     }
   ]
 }

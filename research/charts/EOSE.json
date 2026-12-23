@@ -1,18 +1,10 @@
 {
   "ticker": "EOSE",
-  "updated": "2026-12-23 19:44:44",
+  "updated": "2026-12-23 23:51:59",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-23",
-      "open": 6.88,
-      "high": 7.24,
-      "low": 6.39,
-      "close": 6.49,
-      "volume": 21227800
-    },
     {
       "date": "2026-06-24",
       "open": 6.515,
@@ -1024,10 +1016,10 @@
     {
       "date": "2026-12-23",
       "open": 1.33,
-      "high": 1.5,
+      "high": 1.52,
       "low": 1.305,
       "close": 1.47,
-      "volume": 17740609
+      "volume": 25322971
     }
   ]
 }

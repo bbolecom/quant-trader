@@ -1,18 +1,10 @@
 {
   "ticker": "STLA",
-  "updated": "2026-12-23 19:44:32",
+  "updated": "2026-12-23 23:51:52",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-23",
-      "open": 6.16,
-      "high": 6.18,
-      "low": 5.96,
-      "close": 5.96,
-      "volume": 27754900
-    },
     {
       "date": "2026-06-24",
       "open": 5.9,
@@ -1026,8 +1018,8 @@
       "open": 3.14,
       "high": 3.19,
       "low": 3.11,
-      "close": 3.16,
-      "volume": 40948246
+      "close": 3.17,
+      "volume": 52719710
     }
   ]
 }
