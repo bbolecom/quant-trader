@@ -1,6 +1,6 @@
 {
   "ticker": "FLO",
-  "updated": "2026-12-23 23:51:52",
+  "updated": "2026-12-24 01:29:51",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1014,11 +1014,19 @@
       "volume": 12404800
     },
     {
+      "date": "2026-12-22",
+      "open": 5.0,
+      "high": 5.49,
+      "low": 4.89,
+      "close": 5.33,
+      "volume": 25448500
+    },
+    {
       "date": "2026-12-23",
       "open": 5.33,
       "high": 5.41,
       "low": 4.895,
-      "close": 4.99,
+      "close": NaN,
       "volume": 12020028
     }
   ]

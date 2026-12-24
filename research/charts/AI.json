@@ -1,6 +1,6 @@
 {
   "ticker": "AI",
-  "updated": "2026-12-23 23:51:56",
+  "updated": "2026-12-24 01:31:21",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1014,11 +1014,19 @@
       "volume": 8243900
     },
     {
+      "date": "2026-12-22",
+      "open": 4.83,
+      "high": 4.98,
+      "low": 4.77,
+      "close": 4.86,
+      "volume": 5821100
+    },
+    {
       "date": "2026-12-23",
       "open": 4.82,
       "high": 4.87,
       "low": 4.71,
-      "close": 4.85,
+      "close": NaN,
       "volume": 4324017
     }
   ]

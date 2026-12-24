@@ -1,6 +1,6 @@
 {
   "ticker": "SNDK",
-  "updated": "2026-12-23 23:51:54",
+  "updated": "2026-12-24 01:31:20",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1014,11 +1014,19 @@
       "volume": 96314800
     },
     {
+      "date": "2026-12-22",
+      "open": 85.25,
+      "high": 86.62,
+      "low": 83.67,
+      "close": 86.34,
+      "volume": 84542000
+    },
+    {
       "date": "2026-12-23",
       "open": 84.84,
       "high": 87.91,
       "low": 84.16,
-      "close": 87.315,
+      "close": NaN,
       "volume": 66918860
     }
   ]

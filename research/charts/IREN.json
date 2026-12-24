@@ -1,6 +1,6 @@
 {
   "ticker": "IREN",
-  "updated": "2026-12-23 23:52:08",
+  "updated": "2026-12-24 01:30:04",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1014,11 +1014,19 @@
       "volume": 67308700
     },
     {
+      "date": "2026-12-22",
+      "open": 12.995,
+      "high": 13.056,
+      "low": 12.0,
+      "close": 12.34,
+      "volume": 77866800
+    },
+    {
       "date": "2026-12-23",
       "open": 12.205,
       "high": 12.7,
       "low": 11.84,
-      "close": 12.65,
+      "close": NaN,
       "volume": 59106922
     }
   ]

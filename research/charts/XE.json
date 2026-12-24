@@ -1,6 +1,6 @@
 {
   "ticker": "XE",
-  "updated": "2026-12-23 23:51:51",
+  "updated": "2026-12-24 01:29:51",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1014,11 +1014,19 @@
       "volume": 24832700
     },
     {
+      "date": "2026-12-22",
+      "open": 10.12,
+      "high": 10.36,
+      "low": 9.65,
+      "close": 9.84,
+      "volume": 10072700
+    },
+    {
       "date": "2026-12-23",
       "open": 9.8,
       "high": 10.31,
       "low": 9.73,
-      "close": 10.01,
+      "close": NaN,
       "volume": 7986161
     }
   ]

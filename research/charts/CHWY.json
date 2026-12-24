@@ -1,6 +1,6 @@
 {
   "ticker": "CHWY",
-  "updated": "2026-12-23 23:51:52",
+  "updated": "2026-12-24 01:29:51",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1014,11 +1014,19 @@
       "volume": 13576300
     },
     {
+      "date": "2026-12-22",
+      "open": 28.06,
+      "high": 28.29,
+      "low": 27.14,
+      "close": 27.18,
+      "volume": 8655300
+    },
+    {
       "date": "2026-12-23",
       "open": 27.2,
       "high": 27.39,
       "low": 26.625,
-      "close": 26.89,
+      "close": NaN,
       "volume": 5721540
     }
   ]

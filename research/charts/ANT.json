@@ -1,6 +1,6 @@
 {
   "ticker": "ANT",
-  "updated": "2026-12-23 23:52:06",
+  "updated": "2026-12-24 01:30:03",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -182,11 +182,19 @@
       "volume": 231547400
     },
     {
+      "date": "2026-12-22",
+      "open": 143.52,
+      "high": 146.5,
+      "low": 135.12,
+      "close": 137.85,
+      "volume": 168921200
+    },
+    {
       "date": "2026-12-23",
       "open": 140.515,
       "high": 153.07,
       "low": 140.45,
-      "close": 152.91,
+      "close": NaN,
       "volume": 151430482
     }
   ]

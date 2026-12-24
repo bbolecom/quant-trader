@@ -1,6 +1,6 @@
 {
   "ticker": "TRLV",
-  "updated": "2026-12-23 23:52:05",
+  "updated": "2026-12-24 01:30:02",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1014,11 +1014,19 @@
       "volume": 6246900
     },
     {
+      "date": "2026-12-22",
+      "open": 8.25,
+      "high": 8.65,
+      "low": 7.94,
+      "close": 8.1,
+      "volume": 5500400
+    },
+    {
       "date": "2026-12-23",
       "open": 8.01,
       "high": 8.25,
       "low": 7.59,
-      "close": 7.95,
+      "close": NaN,
       "volume": 5604131
     }
   ]

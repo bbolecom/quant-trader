@@ -1,6 +1,6 @@
 {
   "ticker": "USAR",
-  "updated": "2026-12-23 23:52:06",
+  "updated": "2026-12-24 01:31:18",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1014,11 +1014,19 @@
       "volume": 24919200
     },
     {
+      "date": "2026-12-22",
+      "open": 5.24,
+      "high": 5.94,
+      "low": 5.19,
+      "close": 5.58,
+      "volume": 61156000
+    },
+    {
       "date": "2026-12-23",
       "open": 5.98,
       "high": 6.99,
-      "low": 5.71,
-      "close": 5.82,
+      "low": 5.7,
+      "close": NaN,
       "volume": 157431969
     }
   ]

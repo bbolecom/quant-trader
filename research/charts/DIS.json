@@ -1,6 +1,6 @@
 {
   "ticker": "DIS",
-  "updated": "2026-12-23 23:52:07",
+  "updated": "2026-12-24 01:30:04",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1014,11 +1014,19 @@
       "volume": 11183600
     },
     {
+      "date": "2026-12-22",
+      "open": 131.89,
+      "high": 132.45,
+      "low": 131.31,
+      "close": 132.15,
+      "volume": 8445500
+    },
+    {
       "date": "2026-12-23",
       "open": 133.48,
       "high": 135.435,
       "low": 133.0,
-      "close": 134.94,
+      "close": NaN,
       "volume": 10170587
     }
   ]

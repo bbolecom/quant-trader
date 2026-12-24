@@ -1,6 +1,6 @@
 {
   "ticker": "OPEN",
-  "updated": "2026-12-23 23:51:57",
+  "updated": "2026-12-24 01:31:21",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1014,11 +1014,19 @@
       "volume": 51113400
     },
     {
+      "date": "2026-12-22",
+      "open": 1.12,
+      "high": 1.17,
+      "low": 1.07,
+      "close": 1.12,
+      "volume": 44705200
+    },
+    {
       "date": "2026-12-23",
       "open": 1.13,
       "high": 1.23,
       "low": 1.09,
-      "close": 1.17,
+      "close": NaN,
       "volume": 40466776
     }
   ]

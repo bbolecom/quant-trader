@@ -1,6 +1,6 @@
 {
   "ticker": "CRDO",
-  "updated": "2026-12-23 23:52:06",
+  "updated": "2026-12-24 01:30:02",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1014,11 +1014,19 @@
       "volume": 6501700
     },
     {
+      "date": "2026-12-22",
+      "open": 93.95,
+      "high": 94.79,
+      "low": 91.61,
+      "close": 93.31,
+      "volume": 6497000
+    },
+    {
       "date": "2026-12-23",
       "open": 91.6,
       "high": 97.28,
       "low": 90.9036,
-      "close": 96.99,
+      "close": NaN,
       "volume": 5135781
     }
   ]

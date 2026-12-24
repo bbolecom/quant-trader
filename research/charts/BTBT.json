@@ -1,6 +1,6 @@
 {
   "ticker": "BTBT",
-  "updated": "2026-12-23 23:51:59",
+  "updated": "2026-12-24 01:31:22",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1014,11 +1014,19 @@
       "volume": 11817100
     },
     {
+      "date": "2026-12-22",
+      "open": 0.52,
+      "high": 0.53,
+      "low": 0.499,
+      "close": 0.524,
+      "volume": 8067200
+    },
+    {
       "date": "2026-12-23",
       "open": 0.5205,
       "high": 0.5399,
       "low": 0.5049,
-      "close": 0.5328,
+      "close": NaN,
       "volume": 9216366
     }
   ]

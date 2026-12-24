@@ -1,6 +1,6 @@
 {
   "ticker": "BE",
-  "updated": "2026-12-23 23:52:07",
+  "updated": "2026-12-24 01:30:03",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1014,11 +1014,19 @@
       "volume": 8729900
     },
     {
+      "date": "2026-12-22",
+      "open": 201.42,
+      "high": 207.22,
+      "low": 197.44,
+      "close": 207.01,
+      "volume": 8142200
+    },
+    {
       "date": "2026-12-23",
       "open": 204.16,
       "high": 217.51,
       "low": 201.08,
-      "close": 217.51,
+      "close": NaN,
       "volume": 10251818
     }
   ]

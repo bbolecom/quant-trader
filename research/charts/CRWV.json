@@ -1,6 +1,6 @@
 {
   "ticker": "CRWV",
-  "updated": "2026-12-23 23:52:06",
+  "updated": "2026-12-24 01:30:03",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1014,11 +1014,19 @@
       "volume": 36059100
     },
     {
+      "date": "2026-12-22",
+      "open": 53.0,
+      "high": 53.69,
+      "low": 51.05,
+      "close": 52.27,
+      "volume": 33162100
+    },
+    {
       "date": "2026-12-23",
       "open": 51.875,
       "high": 56.26,
       "low": 50.88,
-      "close": 55.74,
+      "close": NaN,
       "volume": 42827520
     }
   ]
