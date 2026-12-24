@@ -1,18 +1,10 @@
 {
   "ticker": "BW",
-  "updated": "2026-12-24 01:31:23",
+  "updated": "2026-12-24 19:43:12",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-24",
-      "open": 15.82,
-      "high": 15.82,
-      "low": 14.15,
-      "close": 14.42,
-      "volume": 4986300
-    },
     {
       "date": "2026-06-25",
       "open": 14.8,
@@ -1025,9 +1017,17 @@
       "date": "2026-12-23",
       "open": 4.16,
       "high": 4.54,
-      "low": 4.14,
-      "close": NaN,
-      "volume": 3831008
+      "low": 4.13,
+      "close": 4.48,
+      "volume": 3831800
+    },
+    {
+      "date": "2026-12-24",
+      "open": 4.52,
+      "high": 4.775,
+      "low": 4.47,
+      "close": 4.54,
+      "volume": 2378778
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "ticker": "RBLX",
-  "updated": "2026-12-24 01:30:05",
+  "updated": "2026-12-24 19:43:17",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-24",
-      "open": 47.0,
-      "high": 49.54,
-      "low": 46.6,
-      "close": 47.94,
-      "volume": 8146400
-    },
     {
       "date": "2026-06-25",
       "open": 47.74,
@@ -1026,8 +1018,16 @@
       "open": 75.265,
       "high": 77.34,
       "low": 75.041,
-      "close": NaN,
-      "volume": 18896314
+      "close": 76.75,
+      "volume": 18898100
+    },
+    {
+      "date": "2026-12-24",
+      "open": 77.81,
+      "high": 78.28,
+      "low": 76.705,
+      "close": 77.61,
+      "volume": 4773129
     }
   ]
 }

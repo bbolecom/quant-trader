@@ -1,18 +1,10 @@
 {
   "ticker": "ALM",
-  "updated": "2026-12-24 01:31:19",
+  "updated": "2026-12-24 19:43:06",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-24",
-      "open": 17.5,
-      "high": 17.74,
-      "low": 16.34,
-      "close": 16.46,
-      "volume": 4447600
-    },
     {
       "date": "2026-06-25",
       "open": 16.79,
@@ -1026,8 +1018,16 @@
       "open": 8.83,
       "high": 9.72,
       "low": 8.8,
-      "close": NaN,
-      "volume": 19028059
+      "close": 9.21,
+      "volume": 19186000
+    },
+    {
+      "date": "2026-12-24",
+      "open": 8.9837,
+      "high": 9.49,
+      "low": 8.57,
+      "close": 9.35,
+      "volume": 5286041
     }
   ]
 }

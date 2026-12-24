@@ -1,18 +1,10 @@
 {
   "ticker": "VG",
-  "updated": "2026-12-24 01:31:19",
+  "updated": "2026-12-24 19:43:05",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-24",
-      "open": 10.92,
-      "high": 11.1,
-      "low": 10.31,
-      "close": 10.51,
-      "volume": 14867300
-    },
     {
       "date": "2026-06-25",
       "open": 10.4,
@@ -1024,10 +1016,18 @@
     {
       "date": "2026-12-23",
       "open": 11.33,
-      "high": 11.495,
+      "high": 11.5,
       "low": 11.29,
-      "close": NaN,
-      "volume": 8637809
+      "close": 11.38,
+      "volume": 8651800
+    },
+    {
+      "date": "2026-12-24",
+      "open": 11.37,
+      "high": 11.575,
+      "low": 11.35,
+      "close": 11.56,
+      "volume": 3956884
     }
   ]
 }

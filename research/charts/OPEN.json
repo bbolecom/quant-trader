@@ -1,18 +1,10 @@
 {
   "ticker": "OPEN",
-  "updated": "2026-12-24 01:31:21",
+  "updated": "2026-12-24 19:43:08",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-24",
-      "open": 4.2,
-      "high": 4.487,
-      "low": 4.19,
-      "close": 4.28,
-      "volume": 37124500
-    },
     {
       "date": "2026-06-25",
       "open": 4.31,
@@ -1026,8 +1018,16 @@
       "open": 1.13,
       "high": 1.23,
       "low": 1.09,
-      "close": NaN,
-      "volume": 40466776
+      "close": 1.17,
+      "volume": 40696900
+    },
+    {
+      "date": "2026-12-24",
+      "open": 1.19,
+      "high": 1.27,
+      "low": 1.16,
+      "close": 1.19,
+      "volume": 20013060
     }
   ]
 }

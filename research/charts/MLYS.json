@@ -1,18 +1,10 @@
 {
   "ticker": "MLYS",
-  "updated": "2026-12-24 01:31:24",
+  "updated": "2026-12-24 19:43:14",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-24",
-      "open": 25.61,
-      "high": 26.35,
-      "low": 25.5,
-      "close": 25.775,
-      "volume": 1453000
-    },
     {
       "date": "2026-06-25",
       "open": 25.54,
@@ -1025,9 +1017,17 @@
       "date": "2026-12-23",
       "open": 13.13,
       "high": 13.92,
-      "low": 13.1,
-      "close": NaN,
-      "volume": 2762479
+      "low": 13.08,
+      "close": 13.54,
+      "volume": 2763000
+    },
+    {
+      "date": "2026-12-24",
+      "open": 13.44,
+      "high": 13.58,
+      "low": 13.08,
+      "close": 13.16,
+      "volume": 1020247
     }
   ]
 }

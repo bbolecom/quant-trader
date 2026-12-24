@@ -1,6 +1,6 @@
 {
   "ticker": "GETY",
-  "updated": "2026-12-24 01:31:24",
+  "updated": "2026-12-24 19:43:14",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -892,6 +892,14 @@
       "low": 0.001,
       "close": 0.001,
       "volume": 561500
+    },
+    {
+      "date": "2026-12-23",
+      "open": 0.001,
+      "high": 0.002,
+      "low": 0.001,
+      "close": 0.002,
+      "volume": 148300
     }
   ]
 }

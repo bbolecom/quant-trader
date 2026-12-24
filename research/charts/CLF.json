@@ -1,18 +1,10 @@
 {
   "ticker": "CLF",
-  "updated": "2026-12-24 01:31:19",
+  "updated": "2026-12-24 19:43:05",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-24",
-      "open": 10.93,
-      "high": 11.01,
-      "low": 10.47,
-      "close": 10.57,
-      "volume": 17497300
-    },
     {
       "date": "2026-06-25",
       "open": 10.6,
@@ -1026,8 +1018,16 @@
       "open": 13.0,
       "high": 13.58,
       "low": 12.96,
-      "close": NaN,
-      "volume": 17497874
+      "close": 13.49,
+      "volume": 17521900
+    },
+    {
+      "date": "2026-12-24",
+      "open": 13.49,
+      "high": 13.68,
+      "low": 13.38,
+      "close": 13.65,
+      "volume": 7338088
     }
   ]
 }

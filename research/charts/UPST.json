@@ -1,18 +1,10 @@
 {
   "ticker": "UPST",
-  "updated": "2026-12-24 01:31:21",
+  "updated": "2026-12-24 19:43:09",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-24",
-      "open": 31.67,
-      "high": 33.99,
-      "low": 31.42,
-      "close": 32.65,
-      "volume": 4795600
-    },
     {
       "date": "2026-06-25",
       "open": 33.14,
@@ -1023,11 +1015,19 @@
     },
     {
       "date": "2026-12-23",
-      "open": 18.3,
+      "open": 18.29,
       "high": 18.405,
       "low": 17.43,
-      "close": NaN,
-      "volume": 3675700
+      "close": 18.25,
+      "volume": 3676100
+    },
+    {
+      "date": "2026-12-24",
+      "open": 18.44,
+      "high": 18.75,
+      "low": 18.215,
+      "close": 18.38,
+      "volume": 2246338
     }
   ]
 }

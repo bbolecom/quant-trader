@@ -1,18 +1,10 @@
 {
   "ticker": "NAT",
-  "updated": "2026-12-24 01:31:19",
+  "updated": "2026-12-24 19:43:04",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-24",
-      "open": 6.46,
-      "high": 6.7,
-      "low": 6.39,
-      "close": 6.47,
-      "volume": 9928100
-    },
     {
       "date": "2026-06-25",
       "open": 6.44,
@@ -1025,9 +1017,17 @@
       "date": "2026-12-23",
       "open": 7.33,
       "high": 7.63,
-      "low": 7.31,
-      "close": NaN,
-      "volume": 7956323
+      "low": 7.3,
+      "close": 7.62,
+      "volume": 8004800
+    },
+    {
+      "date": "2026-12-24",
+      "open": 7.61,
+      "high": 7.7376,
+      "low": 7.6,
+      "close": 7.61,
+      "volume": 2173418
     }
   ]
 }

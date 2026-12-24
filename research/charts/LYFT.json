@@ -1,18 +1,10 @@
 {
   "ticker": "LYFT",
-  "updated": "2026-12-24 01:31:19",
+  "updated": "2026-12-24 19:43:05",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-24",
-      "open": 13.87,
-      "high": 14.785,
-      "low": 13.86,
-      "close": 14.4,
-      "volume": 16122100
-    },
     {
       "date": "2026-06-25",
       "open": 14.66,
@@ -1025,9 +1017,17 @@
       "date": "2026-12-23",
       "open": 15.52,
       "high": 15.66,
-      "low": 15.3342,
-      "close": NaN,
-      "volume": 6670476
+      "low": 15.334,
+      "close": 15.6,
+      "volume": 6671900
+    },
+    {
+      "date": "2026-12-24",
+      "open": 15.72,
+      "high": 16.365,
+      "low": 15.61,
+      "close": 16.22,
+      "volume": 6245994
     }
   ]
 }
