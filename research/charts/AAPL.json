@@ -1,6 +1,6 @@
 {
   "ticker": "AAPL",
-  "updated": "2026-12-25 01:21:45",
+  "updated": "2026-12-25 19:30:10",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1023,11 +1023,11 @@
     },
     {
       "date": "2026-12-24",
-      "open": 343.62,
+      "open": 343.58,
       "high": 345.83,
-      "low": 342.6005,
-      "close": NaN,
-      "volume": 12929927
+      "low": 342.6,
+      "close": 345.67,
+      "volume": 12929900
     }
   ]
 }
