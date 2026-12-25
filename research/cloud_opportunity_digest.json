@@ -1,21 +1,21 @@
 {
-  "date": "2026-12-24",
-  "updated": "2026-12-24 01:31:25",
-  "title": "📊 量化机会 57条 · 2026-12-24",
-  "total_actionable": 57,
+  "date": "2026-12-25",
+  "updated": "2026-12-25 01:22:58",
+  "title": "📊 量化机会 65条 · 2026-12-25",
+  "total_actionable": 65,
   "strategies": [
     {
       "id": "daily_pick",
       "name": "每日选股 · 统一入口",
       "path": "research/daily_pick_today.json",
-      "actionable": 4,
+      "actionable": 14,
       "symbols": [
         "—",
         "USAR",
-        "NAT"
+        "ALM"
       ],
       "has_data": true,
-      "data_date": "2026-12-24"
+      "data_date": "2026-12-25"
     },
     {
       "id": "fleet_csp",
@@ -30,14 +30,14 @@
       "id": "sndk_iron",
       "name": "SNDK铁鹰收租",
       "path": "research/sndk_iron_today.json",
-      "actionable": 4,
+      "actionable": 5,
       "symbols": [
+        "SNDK",
         "SOFI",
-        "QQQ",
-        "SPY"
+        "QQQ"
       ],
       "has_data": true,
-      "data_date": "2026-12-24"
+      "data_date": "2026-12-25"
     },
     {
       "id": "vrp",
@@ -50,20 +50,20 @@
         "META"
       ],
       "has_data": true,
-      "data_date": "2026-12-24"
+      "data_date": "2026-12-25"
     },
     {
       "id": "capital_flow",
       "name": "资金流向操盘痕迹",
       "path": "research/flow_daily_today.json",
-      "actionable": 8,
+      "actionable": 5,
       "symbols": [
-        "MLYS",
-        "CDNS",
-        "TECK"
+        "HOOD",
+        "TQQQ",
+        "STLA"
       ],
       "has_data": true,
-      "data_date": "2026-12-24"
+      "data_date": "2026-12-25"
     },
     {
       "id": "flow_strategy",
@@ -81,7 +81,7 @@
       "actionable": 0,
       "symbols": [],
       "has_data": true,
-      "data_date": "2026-12-24"
+      "data_date": "2026-12-25"
     },
     {
       "id": "extreme20",
@@ -90,7 +90,7 @@
       "actionable": 0,
       "symbols": [],
       "has_data": true,
-      "data_date": "2026-12-24"
+      "data_date": "2026-12-25"
     },
     {
       "id": "meme_long",
@@ -103,7 +103,7 @@
         "TTMI"
       ],
       "has_data": true,
-      "data_date": "2026-12-24"
+      "data_date": "2026-12-25"
     },
     {
       "id": "whipsaw_short",
@@ -112,7 +112,7 @@
       "actionable": 0,
       "symbols": [],
       "has_data": true,
-      "data_date": "2026-12-24"
+      "data_date": "2026-12-25"
     },
     {
       "id": "short_squeeze",
@@ -129,7 +129,7 @@
     }
   ],
   "push_preview": {
-    "title": "📊 量化机会 57条 · 2026-12-24",
-    "body": "大盘 🔴 弱市（SPY<MA50） · 每日选股可开 4\n• 每日选股 · 统一入口: 4 · —、USAR、NAT\n• SNDK铁鹰收租: 4 · SOFI、QQQ、SPY\n• VRP波动率溢价: 5 · TSLA、AVGO、META\n• 资金流向操盘痕迹: 8 · MLYS、CDNS、TECK\n• Meme规律 · Ultra80: 35 · PLTR、SMCI、TTMI\n• 安飞士做空: 1 · SPCE、MBX、ORKA"
+    "title": "📊 量化机会 65条 · 2026-12-25",
+    "body": "大盘 🔴 弱市（SPY<MA50） · 每日选股可开 14\n• 每日选股 · 统一入口: 14 · —、USAR、ALM\n• SNDK铁鹰收租: 5 · SNDK、SOFI、QQQ\n• VRP波动率溢价: 5 · TSLA、AVGO、META\n• 资金流向操盘痕迹: 5 · HOOD、TQQQ、STLA\n• Meme规律 · Ultra80: 35 · PLTR、SMCI、TTMI\n• 安飞士做空: 1 · SPCE、MBX、ORKA"
   }
 }
