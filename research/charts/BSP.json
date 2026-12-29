@@ -1,6 +1,6 @@
 {
   "ticker": "BSP",
-  "updated": "2026-12-29 03:44:15",
+  "updated": "2026-12-29 21:00:01",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1004,6 +1004,14 @@
       "low": 40.83,
       "close": 43.02,
       "volume": 2468000
+    },
+    {
+      "date": "2026-12-29",
+      "open": 43.0,
+      "high": 43.88,
+      "low": 42.1,
+      "close": 42.66,
+      "volume": 2402626
     }
   ]
 }

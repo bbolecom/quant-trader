@@ -1,18 +1,10 @@
 {
   "ticker": "POET",
-  "updated": "2026-12-29 03:44:20",
+  "updated": "2026-12-29 21:00:08",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-29",
-      "open": 9.58,
-      "high": 10.06,
-      "low": 8.68,
-      "close": 9.85,
-      "volume": 24443600
-    },
     {
       "date": "2026-06-30",
       "open": 9.84,
@@ -1019,7 +1011,15 @@
       "high": 3.77,
       "low": 3.63,
       "close": 3.75,
-      "volume": 5790100
+      "volume": 5801700
+    },
+    {
+      "date": "2026-12-29",
+      "open": 3.7,
+      "high": 3.88,
+      "low": 3.67,
+      "close": 3.68,
+      "volume": 5653745
     }
   ]
 }

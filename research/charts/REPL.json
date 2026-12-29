@@ -1,18 +1,10 @@
 {
   "ticker": "REPL",
-  "updated": "2026-12-29 03:44:21",
+  "updated": "2026-12-29 21:00:10",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-29",
-      "open": 11.4,
-      "high": 11.74,
-      "low": 11.0,
-      "close": 11.2,
-      "volume": 3737500
-    },
     {
       "date": "2026-06-30",
       "open": 12.0,
@@ -1020,6 +1012,14 @@
       "low": 22.98,
       "close": 23.24,
       "volume": 1076400
+    },
+    {
+      "date": "2026-12-29",
+      "open": 23.2,
+      "high": 24.54,
+      "low": 23.02,
+      "close": 23.94,
+      "volume": 1682872
     }
   ]
 }

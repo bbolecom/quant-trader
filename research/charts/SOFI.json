@@ -1,18 +1,10 @@
 {
   "ticker": "SOFI",
-  "updated": "2026-12-29 03:44:17",
+  "updated": "2026-12-29 21:00:04",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-29",
-      "open": 18.19,
-      "high": 18.3,
-      "low": 17.5,
-      "close": 18.19,
-      "volume": 76797600
-    },
     {
       "date": "2026-06-30",
       "open": 18.1,
@@ -1019,7 +1011,15 @@
       "high": 13.2,
       "low": 12.99,
       "close": 13.15,
-      "volume": 51775900
+      "volume": 51855000
+    },
+    {
+      "date": "2026-12-29",
+      "open": 13.13,
+      "high": 13.2414,
+      "low": 12.72,
+      "close": 12.79,
+      "volume": 38309595
     }
   ]
 }

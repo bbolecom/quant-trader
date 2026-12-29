@@ -1,18 +1,10 @@
 {
   "ticker": "TRMD",
-  "updated": "2026-12-29 03:44:24",
+  "updated": "2026-12-29 21:00:13",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-29",
-      "open": 27.08,
-      "high": 27.3,
-      "low": 26.29,
-      "close": 26.31,
-      "volume": 818700
-    },
     {
       "date": "2026-06-30",
       "open": 26.06,
@@ -1020,6 +1012,14 @@
       "low": 37.97,
       "close": 39.51,
       "volume": 1207800
+    },
+    {
+      "date": "2026-12-29",
+      "open": 39.7,
+      "high": 40.87,
+      "low": 39.64,
+      "close": 40.68,
+      "volume": 1003508
     }
   ]
 }

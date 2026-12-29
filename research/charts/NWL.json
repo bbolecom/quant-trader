@@ -1,18 +1,10 @@
 {
   "ticker": "NWL",
-  "updated": "2026-12-29 03:44:16",
+  "updated": "2026-12-29 21:00:02",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-29",
-      "open": 5.76,
-      "high": 6.15,
-      "low": 5.68,
-      "close": 6.06,
-      "volume": 16187000
-    },
     {
       "date": "2026-06-30",
       "open": 6.02,
@@ -1020,6 +1012,14 @@
       "low": 5.37,
       "close": 5.65,
       "volume": 3714500
+    },
+    {
+      "date": "2026-12-29",
+      "open": 5.63,
+      "high": 5.755,
+      "low": 5.6,
+      "close": 5.71,
+      "volume": 3457310
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "ticker": "QURE",
-  "updated": "2026-12-29 03:44:23",
+  "updated": "2026-12-29 21:00:11",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-29",
-      "open": 48.41,
-      "high": 49.69,
-      "low": 47.07,
-      "close": 47.39,
-      "volume": 2305700
-    },
     {
       "date": "2026-06-30",
       "open": 47.0,
@@ -1020,6 +1012,14 @@
       "low": 18.48,
       "close": 18.73,
       "volume": 959800
+    },
+    {
+      "date": "2026-12-29",
+      "open": 18.64,
+      "high": 19.0,
+      "low": 18.56,
+      "close": 18.63,
+      "volume": 563725
     }
   ]
 }

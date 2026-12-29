@@ -1,18 +1,10 @@
 {
   "ticker": "OTF",
-  "updated": "2026-12-29 03:44:24",
+  "updated": "2026-12-29 21:00:13",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-29",
-      "open": 10.55,
-      "high": 10.776,
-      "low": 10.55,
-      "close": 10.71,
-      "volume": 1737400
-    },
     {
       "date": "2026-06-30",
       "open": 10.32,
@@ -1020,6 +1012,14 @@
       "low": 8.61,
       "close": 8.74,
       "volume": 6614800
+    },
+    {
+      "date": "2026-12-29",
+      "open": 8.71,
+      "high": 8.835,
+      "low": 8.694,
+      "close": 8.785,
+      "volume": 7589885
     }
   ]
 }
