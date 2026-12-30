@@ -1,6 +1,6 @@
 {
   "ticker": "BILI",
-  "updated": "2026-12-30 01:53:32",
+  "updated": "2026-12-30 20:29:51",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1016,10 +1016,18 @@
     {
       "date": "2026-12-29",
       "open": 12.17,
-      "high": 12.17,
+      "high": 12.185,
       "low": 11.63,
-      "close": NaN,
-      "volume": 5033563
+      "close": 11.64,
+      "volume": 5060600
+    },
+    {
+      "date": "2026-12-30",
+      "open": 12.05,
+      "high": 12.1387,
+      "low": 11.915,
+      "close": 12.105,
+      "volume": 4005245
     }
   ]
 }

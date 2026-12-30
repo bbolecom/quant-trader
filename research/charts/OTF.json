@@ -1,6 +1,6 @@
 {
   "ticker": "OTF",
-  "updated": "2026-12-30 01:53:31",
+  "updated": "2026-12-30 20:29:51",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1018,8 +1018,16 @@
       "open": 8.71,
       "high": 8.835,
       "low": 8.694,
-      "close": NaN,
-      "volume": 7981997
+      "close": 8.79,
+      "volume": 8079500
+    },
+    {
+      "date": "2026-12-30",
+      "open": 8.76,
+      "high": 8.81,
+      "low": 8.5099,
+      "close": 8.515,
+      "volume": 4483905
     }
   ]
 }

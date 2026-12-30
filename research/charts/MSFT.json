@@ -1,6 +1,6 @@
 {
   "ticker": "MSFT",
-  "updated": "2026-12-30 01:54:16",
+  "updated": "2026-12-30 20:29:44",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1015,11 +1015,19 @@
     },
     {
       "date": "2026-12-29",
-      "open": 465.1625,
-      "high": 465.27,
+      "open": 465.3,
+      "high": 465.3,
       "low": 459.31,
-      "close": NaN,
-      "volume": 11717714
+      "close": 461.84,
+      "volume": 11752500
+    },
+    {
+      "date": "2026-12-30",
+      "open": 460.72,
+      "high": 467.22,
+      "low": 457.7713,
+      "close": 460.0,
+      "volume": 8760146
     }
   ]
 }

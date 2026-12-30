@@ -1,6 +1,6 @@
 {
   "ticker": "LRCX",
-  "updated": "2026-12-30 01:54:15",
+  "updated": "2026-12-30 20:29:42",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1015,11 +1015,19 @@
     },
     {
       "date": "2026-12-29",
-      "open": 182.29,
+      "open": 182.59,
       "high": 185.7,
       "low": 180.4,
-      "close": NaN,
-      "volume": 7983055
+      "close": 181.22,
+      "volume": 7990000
+    },
+    {
+      "date": "2026-12-30",
+      "open": 181.565,
+      "high": 182.2643,
+      "low": 174.77,
+      "close": 175.99,
+      "volume": 5634278
     }
   ]
 }

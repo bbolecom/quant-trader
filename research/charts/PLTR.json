@@ -1,6 +1,6 @@
 {
   "ticker": "PLTR",
-  "updated": "2026-12-30 01:54:19",
+  "updated": "2026-12-30 20:29:50",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1015,11 +1015,19 @@
     },
     {
       "date": "2026-12-29",
-      "open": 207.085,
-      "high": 209.9225,
+      "open": 207.0,
+      "high": 209.923,
       "low": 206.84,
-      "close": NaN,
-      "volume": 11335317
+      "close": 208.53,
+      "volume": 11413500
+    },
+    {
+      "date": "2026-12-30",
+      "open": 210.253,
+      "high": 216.18,
+      "low": 208.235,
+      "close": 211.39,
+      "volume": 15206219
     }
   ]
 }

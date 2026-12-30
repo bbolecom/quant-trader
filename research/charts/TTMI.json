@@ -1,6 +1,6 @@
 {
   "ticker": "TTMI",
-  "updated": "2026-12-30 01:53:30",
+  "updated": "2026-12-30 20:29:50",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1018,8 +1018,16 @@
       "open": 67.63,
       "high": 68.42,
       "low": 66.58,
-      "close": NaN,
-      "volume": 1452635
+      "close": 67.16,
+      "volume": 1452900
+    },
+    {
+      "date": "2026-12-30",
+      "open": 67.42,
+      "high": 69.51,
+      "low": 66.25,
+      "close": 66.615,
+      "volume": 980422
     }
   ]
 }

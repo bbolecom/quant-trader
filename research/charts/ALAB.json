@@ -1,6 +1,6 @@
 {
   "ticker": "ALAB",
-  "updated": "2026-12-30 01:53:31",
+  "updated": "2026-12-30 20:29:51",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1015,11 +1015,19 @@
     },
     {
       "date": "2026-12-29",
-      "open": 204.08,
+      "open": 204.52,
       "high": 205.46,
-      "low": 195.65,
-      "close": NaN,
-      "volume": 2874236
+      "low": 195.6,
+      "close": 197.75,
+      "volume": 2882900
+    },
+    {
+      "date": "2026-12-30",
+      "open": 198.9,
+      "high": 201.24,
+      "low": 193.1201,
+      "close": 194.92,
+      "volume": 1453134
     }
   ]
 }

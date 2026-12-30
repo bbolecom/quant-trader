@@ -1,6 +1,6 @@
 {
   "ticker": "APLD",
-  "updated": "2026-12-30 01:54:15",
+  "updated": "2026-12-30 20:29:43",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1015,11 +1015,19 @@
     },
     {
       "date": "2026-12-29",
-      "open": 11.85,
+      "open": 11.84,
       "high": 12.66,
       "low": 11.61,
-      "close": NaN,
-      "volume": 23365307
+      "close": 11.69,
+      "volume": 23443100
+    },
+    {
+      "date": "2026-12-30",
+      "open": 11.675,
+      "high": 11.6882,
+      "low": 10.895,
+      "close": 10.975,
+      "volume": 17387315
     }
   ]
 }

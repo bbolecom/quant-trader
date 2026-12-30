@@ -1,6 +1,6 @@
 {
   "ticker": "AGLT",
-  "updated": "2026-12-30 01:53:32",
+  "updated": "2026-12-30 20:29:52",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1015,11 +1015,19 @@
     },
     {
       "date": "2026-12-29",
-      "open": 16.335,
+      "open": 16.34,
       "high": 16.37,
       "low": 14.56,
-      "close": NaN,
-      "volume": 6966167
+      "close": 14.71,
+      "volume": 7087600
+    },
+    {
+      "date": "2026-12-30",
+      "open": 14.585,
+      "high": 14.8,
+      "low": 13.04,
+      "close": 13.3629,
+      "volume": 8094651
     }
   ]
 }

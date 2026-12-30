@@ -1,6 +1,6 @@
 {
   "ticker": "MAT",
-  "updated": "2026-12-30 01:54:15",
+  "updated": "2026-12-30 20:29:43",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1018,8 +1018,16 @@
       "open": 14.28,
       "high": 14.3,
       "low": 13.88,
-      "close": NaN,
-      "volume": 5153115
+      "close": 13.93,
+      "volume": 5153100
+    },
+    {
+      "date": "2026-12-30",
+      "open": 13.92,
+      "high": 14.07,
+      "low": 13.63,
+      "close": 13.69,
+      "volume": 2236202
     }
   ]
 }

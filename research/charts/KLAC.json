@@ -1,6 +1,6 @@
 {
   "ticker": "KLAC",
-  "updated": "2026-12-30 01:54:15",
+  "updated": "2026-12-30 20:29:43",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1015,11 +1015,19 @@
     },
     {
       "date": "2026-12-29",
-      "open": 139.005,
+      "open": 139.0,
       "high": 141.26,
-      "low": 138.76,
-      "close": NaN,
-      "volume": 5630031
+      "low": 138.73,
+      "close": 139.43,
+      "volume": 5664600
+    },
+    {
+      "date": "2026-12-30",
+      "open": 140.135,
+      "high": 140.135,
+      "low": 135.94,
+      "close": 136.91,
+      "volume": 2586226
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "ORCL",
-  "updated": "2026-12-30 01:54:16",
+  "updated": "2026-12-30 20:29:44",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1018,8 +1018,16 @@
       "open": 118.15,
       "high": 118.97,
       "low": 114.79,
-      "close": NaN,
-      "volume": 21041960
+      "close": 115.26,
+      "volume": 21129900
+    },
+    {
+      "date": "2026-12-30",
+      "open": 115.98,
+      "high": 117.1,
+      "low": 111.98,
+      "close": 113.08,
+      "volume": 14069944
     }
   ]
 }

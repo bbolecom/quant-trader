@@ -1,6 +1,6 @@
 {
   "ticker": "MBLY",
-  "updated": "2026-12-30 01:54:15",
+  "updated": "2026-12-30 20:29:42",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1018,8 +1018,16 @@
       "open": 4.83,
       "high": 4.92,
       "low": 4.65,
-      "close": NaN,
-      "volume": 12665067
+      "close": 4.76,
+      "volume": 12665900
+    },
+    {
+      "date": "2026-12-30",
+      "open": 4.8,
+      "high": 4.8,
+      "low": 4.5,
+      "close": 4.515,
+      "volume": 4519207
     }
   ]
 }

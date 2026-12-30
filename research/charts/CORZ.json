@@ -1,6 +1,6 @@
 {
   "ticker": "CORZ",
-  "updated": "2026-12-30 01:54:15",
+  "updated": "2026-12-30 20:29:43",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1015,11 +1015,19 @@
     },
     {
       "date": "2026-12-29",
-      "open": 11.7,
+      "open": 11.72,
       "high": 12.0,
       "low": 11.27,
-      "close": NaN,
-      "volume": 7825224
+      "close": 11.38,
+      "volume": 7825400
+    },
+    {
+      "date": "2026-12-30",
+      "open": 11.45,
+      "high": 11.45,
+      "low": 10.71,
+      "close": 10.7999,
+      "volume": 4745935
     }
   ]
 }
