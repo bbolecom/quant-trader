@@ -1,18 +1,10 @@
 {
   "ticker": "AMZN",
-  "updated": "2026-12-29 03:43:04",
+  "updated": "2026-12-30 01:47:38",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-29",
-      "open": 234.22,
-      "high": 249.71,
-      "low": 233.8,
-      "close": 240.14,
-      "volume": 77619200
-    },
     {
       "date": "2026-06-30",
       "open": 237.35,
@@ -1019,7 +1011,15 @@
       "high": 274.95,
       "low": 271.9,
       "close": 274.04,
-      "volume": 21291700
+      "volume": 21316400
+    },
+    {
+      "date": "2026-12-29",
+      "open": 273.25,
+      "high": 274.63,
+      "low": 272.37,
+      "close": NaN,
+      "volume": 18669711
     }
   ]
 }

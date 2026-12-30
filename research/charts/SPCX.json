@@ -1,18 +1,10 @@
 {
   "ticker": "SPCX",
-  "updated": "2026-12-29 03:43:06",
+  "updated": "2026-12-30 01:47:38",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-29",
-      "open": 157.36,
-      "high": 166.17,
-      "low": 151.74,
-      "close": 164.19,
-      "volume": 81443100
-    },
     {
       "date": "2026-06-30",
       "open": 163.38,
@@ -1019,7 +1011,15 @@
       "high": 156.75,
       "low": 152.48,
       "close": 154.47,
-      "volume": 62560000
+      "volume": 62772400
+    },
+    {
+      "date": "2026-12-29",
+      "open": 154.4,
+      "high": 159.05,
+      "low": 152.91,
+      "close": NaN,
+      "volume": 84736323
     }
   ]
 }
