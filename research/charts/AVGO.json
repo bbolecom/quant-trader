@@ -1,6 +1,6 @@
 {
   "ticker": "AVGO",
-  "updated": "2026-12-31 01:45:02",
+  "updated": "2026-12-31 20:44:16",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1025,9 +1025,17 @@
       "date": "2026-12-30",
       "open": 399.75,
       "high": 402.04,
-      "low": 390.6105,
-      "close": NaN,
-      "volume": 16362770
+      "low": 390.61,
+      "close": 393.69,
+      "volume": 16416800
+    },
+    {
+      "date": "2026-12-31",
+      "open": 390.652,
+      "high": 391.845,
+      "low": 385.2889,
+      "close": 387.42,
+      "volume": 8128817
     }
   ]
 }

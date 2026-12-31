@@ -1,6 +1,6 @@
 {
   "ticker": "EBON",
-  "updated": "2026-12-31 01:45:05",
+  "updated": "2026-12-31 20:44:21",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1026,8 +1026,16 @@
       "open": 1.0,
       "high": 1.09,
       "low": 0.92,
-      "close": NaN,
-      "volume": 12555
+      "close": 0.99,
+      "volume": 12600
+    },
+    {
+      "date": "2026-12-31",
+      "open": 0.9419,
+      "high": 0.975,
+      "low": 0.92,
+      "close": 0.97,
+      "volume": 16725
     }
   ]
 }

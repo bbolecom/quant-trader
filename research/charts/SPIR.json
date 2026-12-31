@@ -1,6 +1,6 @@
 {
   "ticker": "SPIR",
-  "updated": "2026-12-31 01:45:07",
+  "updated": "2026-12-31 20:44:24",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1026,8 +1026,16 @@
       "open": 8.24,
       "high": 8.47,
       "low": 7.805,
-      "close": NaN,
-      "volume": 500908
+      "close": 8.05,
+      "volume": 500900
+    },
+    {
+      "date": "2026-12-31",
+      "open": 8.09,
+      "high": 8.175,
+      "low": 7.8,
+      "close": 8.02,
+      "volume": 329290
     }
   ]
 }

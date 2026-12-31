@@ -1,6 +1,6 @@
 {
   "ticker": "CSCO",
-  "updated": "2026-12-31 01:43:45",
+  "updated": "2026-12-31 20:44:27",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1023,11 +1023,19 @@
     },
     {
       "date": "2026-12-30",
-      "open": 136.25,
+      "open": 136.48,
       "high": 140.02,
       "low": 136.22,
-      "close": NaN,
-      "volume": 22523148
+      "close": 137.38,
+      "volume": 22616100
+    },
+    {
+      "date": "2026-12-31",
+      "open": 137.225,
+      "high": 137.3145,
+      "low": 133.5,
+      "close": 134.41,
+      "volume": 8768951
     }
   ]
 }

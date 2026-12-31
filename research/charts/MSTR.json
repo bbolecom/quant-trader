@@ -1,6 +1,6 @@
 {
   "ticker": "MSTR",
-  "updated": "2026-12-31 01:43:46",
+  "updated": "2026-12-31 20:44:28",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1023,11 +1023,19 @@
     },
     {
       "date": "2026-12-30",
-      "open": 64.28,
+      "open": 64.31,
       "high": 65.46,
-      "low": 61.7399,
-      "close": NaN,
-      "volume": 24312791
+      "low": 61.74,
+      "close": 62.42,
+      "volume": 26625900
+    },
+    {
+      "date": "2026-12-31",
+      "open": 66.242,
+      "high": 67.67,
+      "low": 63.02,
+      "close": 64.0,
+      "volume": 33631796
     }
   ]
 }

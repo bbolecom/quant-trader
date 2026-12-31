@@ -1,6 +1,6 @@
 {
   "ticker": "DAL",
-  "updated": "2026-12-31 01:43:46",
+  "updated": "2026-12-31 20:44:28",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1025,9 +1025,17 @@
       "date": "2026-12-30",
       "open": 84.23,
       "high": 85.65,
-      "low": 84.135,
-      "close": NaN,
-      "volume": 6016751
+      "low": 84.12,
+      "close": 84.47,
+      "volume": 6017200
+    },
+    {
+      "date": "2026-12-31",
+      "open": 82.6,
+      "high": 82.68,
+      "low": 81.0,
+      "close": 81.76,
+      "volume": 5075318
     }
   ]
 }

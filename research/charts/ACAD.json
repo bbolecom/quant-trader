@@ -1,6 +1,6 @@
 {
   "ticker": "ACAD",
-  "updated": "2026-12-31 01:45:07",
+  "updated": "2026-12-31 20:44:25",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1024,10 +1024,18 @@
     {
       "date": "2026-12-30",
       "open": 18.27,
-      "high": 18.5001,
+      "high": 18.5,
       "low": 17.93,
-      "close": NaN,
-      "volume": 1109398
+      "close": 18.25,
+      "volume": 1110800
+    },
+    {
+      "date": "2026-12-31",
+      "open": 18.16,
+      "high": 18.36,
+      "low": 18.08,
+      "close": 18.36,
+      "volume": 465503
     }
   ]
 }

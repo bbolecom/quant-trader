@@ -1,6 +1,6 @@
 {
   "ticker": "RKLB",
-  "updated": "2026-12-31 01:43:47",
+  "updated": "2026-12-31 20:44:29",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1023,11 +1023,19 @@
     },
     {
       "date": "2026-12-30",
-      "open": 53.65,
+      "open": 53.6,
       "high": 54.74,
       "low": 51.915,
-      "close": NaN,
-      "volume": 12796478
+      "close": 53.46,
+      "volume": 12950000
+    },
+    {
+      "date": "2026-12-31",
+      "open": 53.09,
+      "high": 53.86,
+      "low": 51.22,
+      "close": 51.9001,
+      "volume": 9744516
     }
   ]
 }

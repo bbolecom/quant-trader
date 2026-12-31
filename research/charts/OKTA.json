@@ -1,6 +1,6 @@
 {
   "ticker": "OKTA",
-  "updated": "2026-12-31 01:45:01",
+  "updated": "2026-12-31 20:44:14",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1024,10 +1024,18 @@
     {
       "date": "2026-12-30",
       "open": 248.07,
-      "high": 263.9999,
+      "high": 264.0,
       "low": 247.99,
-      "close": NaN,
-      "volume": 5795449
+      "close": 254.05,
+      "volume": 5827300
+    },
+    {
+      "date": "2026-12-31",
+      "open": 253.54,
+      "high": 257.8452,
+      "low": 244.16,
+      "close": 249.37,
+      "volume": 2485878
     }
   ]
 }

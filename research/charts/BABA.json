@@ -1,6 +1,6 @@
 {
   "ticker": "BABA",
-  "updated": "2026-12-31 01:43:46",
+  "updated": "2026-12-31 20:44:28",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1024,10 +1024,18 @@
     {
       "date": "2026-12-30",
       "open": 82.865,
-      "high": 83.135,
+      "high": 83.14,
       "low": 81.54,
-      "close": NaN,
-      "volume": 10730163
+      "close": 81.58,
+      "volume": 11349200
+    },
+    {
+      "date": "2026-12-31",
+      "open": 82.44,
+      "high": 82.86,
+      "low": 81.44,
+      "close": 82.025,
+      "volume": 6633063
     }
   ]
 }

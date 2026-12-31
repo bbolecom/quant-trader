@@ -1,6 +1,6 @@
 {
   "ticker": "IONQ",
-  "updated": "2026-12-31 01:45:08",
+  "updated": "2026-12-31 20:44:26",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1025,9 +1025,17 @@
       "date": "2026-12-30",
       "open": 33.05,
       "high": 34.51,
-      "low": 31.4512,
-      "close": NaN,
-      "volume": 64318537
+      "low": 31.451,
+      "close": 33.92,
+      "volume": 64837800
+    },
+    {
+      "date": "2026-12-31",
+      "open": 33.66,
+      "high": 34.96,
+      "low": 32.2501,
+      "close": 32.6901,
+      "volume": 38743166
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "VCX",
-  "updated": "2026-12-31 01:45:07",
+  "updated": "2026-12-31 20:44:24",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1025,9 +1025,17 @@
       "date": "2026-12-30",
       "open": 17.38,
       "high": 17.83,
-      "low": 16.7001,
+      "low": 16.7,
       "close": 16.84,
-      "volume": 356531
+      "volume": 358400
+    },
+    {
+      "date": "2026-12-31",
+      "open": 16.8,
+      "high": 17.0852,
+      "low": 16.16,
+      "close": 16.295,
+      "volume": 346355
     }
   ]
 }

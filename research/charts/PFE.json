@@ -1,6 +1,6 @@
 {
   "ticker": "PFE",
-  "updated": "2026-12-31 01:43:47",
+  "updated": "2026-12-31 20:44:29",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1024,10 +1024,18 @@
     {
       "date": "2026-12-30",
       "open": 26.67,
-      "high": 26.82,
+      "high": 26.83,
       "low": 26.51,
-      "close": NaN,
-      "volume": 24122900
+      "close": 26.55,
+      "volume": 26781500
+    },
+    {
+      "date": "2026-12-31",
+      "open": 26.485,
+      "high": 26.525,
+      "low": 26.24,
+      "close": 26.33,
+      "volume": 12988932
     }
   ]
 }

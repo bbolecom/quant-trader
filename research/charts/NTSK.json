@@ -1,6 +1,6 @@
 {
   "ticker": "NTSK",
-  "updated": "2026-12-31 01:43:44",
+  "updated": "2026-12-31 20:44:27",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1024,10 +1024,18 @@
     {
       "date": "2026-12-30",
       "open": 42.5,
-      "high": 45.36,
+      "high": 45.37,
       "low": 42.05,
-      "close": NaN,
-      "volume": 13037348
+      "close": 44.88,
+      "volume": 13449900
+    },
+    {
+      "date": "2026-12-31",
+      "open": 44.92,
+      "high": 45.1948,
+      "low": 42.49,
+      "close": 43.75,
+      "volume": 6593389
     }
   ]
 }

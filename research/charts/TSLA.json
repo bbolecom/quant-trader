@@ -1,6 +1,6 @@
 {
   "ticker": "TSLA",
-  "updated": "2026-12-31 01:45:02",
+  "updated": "2026-12-31 20:44:16",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1026,8 +1026,16 @@
       "open": 388.0,
       "high": 390.5,
       "low": 382.33,
-      "close": NaN,
-      "volume": 19469277
+      "close": 387.54,
+      "volume": 19722800
+    },
+    {
+      "date": "2026-12-31",
+      "open": 387.36,
+      "high": 393.1855,
+      "low": 383.6,
+      "close": 390.95,
+      "volume": 19179113
     }
   ]
 }
