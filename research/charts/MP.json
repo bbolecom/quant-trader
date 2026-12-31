@@ -1,6 +1,6 @@
 {
   "ticker": "MP",
-  "updated": "2026-12-30 20:29:42",
+  "updated": "2026-12-31 01:14:24",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1026,8 +1026,8 @@
       "open": 42.4,
       "high": 42.79,
       "low": 41.26,
-      "close": 41.86,
-      "volume": 7936234
+      "close": NaN,
+      "volume": 9628721
     }
   ]
 }

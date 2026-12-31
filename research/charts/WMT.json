@@ -1,6 +1,6 @@
 {
   "ticker": "WMT",
-  "updated": "2026-12-30 01:47:37",
+  "updated": "2026-12-31 01:14:41",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1015,11 +1015,19 @@
     },
     {
       "date": "2026-12-29",
-      "open": 124.05,
+      "open": 124.08,
       "high": 124.64,
       "low": 123.81,
+      "close": 124.61,
+      "volume": 11985100
+    },
+    {
+      "date": "2026-12-30",
+      "open": 124.0,
+      "high": 124.48,
+      "low": 122.9509,
       "close": NaN,
-      "volume": 11950506
+      "volume": 13408015
     }
   ]
 }

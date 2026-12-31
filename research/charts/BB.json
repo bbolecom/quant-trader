@@ -1,6 +1,6 @@
 {
   "ticker": "BB",
-  "updated": "2026-12-30 01:47:35",
+  "updated": "2026-12-31 01:14:38",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1018,8 +1018,16 @@
       "open": 13.08,
       "high": 13.18,
       "low": 12.88,
+      "close": 12.95,
+      "volume": 16506100
+    },
+    {
+      "date": "2026-12-30",
+      "open": 13.67,
+      "high": 14.67,
+      "low": 13.53,
       "close": NaN,
-      "volume": 16380983
+      "volume": 43888495
     }
   ]
 }
