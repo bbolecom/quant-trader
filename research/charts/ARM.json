@@ -1,6 +1,6 @@
 {
   "ticker": "ARM",
-  "updated": "2027-01-01 01:56:48",
+  "updated": "2027-01-01 21:04:56",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1023,11 +1023,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 173.07,
+      "open": 173.56,
       "high": 174.82,
       "low": 169.65,
-      "close": NaN,
-      "volume": 2719916
+      "close": 171.56,
+      "volume": 2723600
     }
   ]
 }

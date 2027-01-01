@@ -1,18 +1,10 @@
 {
   "ticker": "KLIC",
-  "updated": "2026-12-30 20:29:50",
+  "updated": "2027-01-01 21:04:57",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-30",
-      "open": 129.5,
-      "high": 134.8,
-      "low": 127.21,
-      "close": 133.76,
-      "volume": 1127400
-    },
     {
       "date": "2026-07-01",
       "open": 127.83,
@@ -1026,8 +1018,16 @@
       "open": 55.9,
       "high": 55.9,
       "low": 54.14,
-      "close": 54.484,
-      "volume": 137063
+      "close": 54.6,
+      "volume": 246200
+    },
+    {
+      "date": "2026-12-31",
+      "open": 54.16,
+      "high": 54.36,
+      "low": 53.5,
+      "close": 54.13,
+      "volume": 456500
     }
   ]
 }

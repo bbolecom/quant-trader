@@ -1,18 +1,10 @@
 {
   "ticker": "AMKR",
-  "updated": "2026-12-30 20:29:51",
+  "updated": "2027-01-01 21:04:57",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-30",
-      "open": 83.16,
-      "high": 87.24,
-      "low": 82.8,
-      "close": 86.23,
-      "volume": 4513500
-    },
     {
       "date": "2026-07-01",
       "open": 82.12,
@@ -1026,8 +1018,16 @@
       "open": 30.24,
       "high": 30.38,
       "low": 29.64,
-      "close": 29.81,
-      "volume": 1375707
+      "close": 29.83,
+      "volume": 2132800
+    },
+    {
+      "date": "2026-12-31",
+      "open": 29.45,
+      "high": 29.86,
+      "low": 28.87,
+      "close": 29.33,
+      "volume": 2771400
     }
   ]
 }

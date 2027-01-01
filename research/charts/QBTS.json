@@ -1,6 +1,6 @@
 {
   "ticker": "QBTS",
-  "updated": "2027-01-01 01:55:18",
+  "updated": "2027-01-01 21:04:59",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1023,11 +1023,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 8.6435,
-      "high": 8.8499,
+      "open": 8.67,
+      "high": 8.85,
       "low": 8.34,
-      "close": NaN,
-      "volume": 16649474
+      "close": 8.45,
+      "volume": 16674300
     }
   ]
 }

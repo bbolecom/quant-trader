@@ -1,6 +1,6 @@
 {
   "ticker": "QS",
-  "updated": "2027-01-01 01:56:44",
+  "updated": "2027-01-01 21:04:50",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1023,11 +1023,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 2.5,
+      "open": 2.51,
       "high": 2.56,
       "low": 2.44,
-      "close": NaN,
-      "volume": 16251978
+      "close": 2.535,
+      "volume": 16268700
     }
   ]
 }
