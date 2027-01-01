@@ -1,18 +1,10 @@
 {
   "ticker": "RXT",
-  "updated": "2026-12-31 20:44:22",
+  "updated": "2027-01-01 01:40:44",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-30",
-      "open": 6.39,
-      "high": 6.74,
-      "low": 6.221,
-      "close": 6.53,
-      "volume": 11103700
-    },
     {
       "date": "2026-07-01",
       "open": 6.54,
@@ -1034,8 +1026,8 @@
       "open": 1.91,
       "high": 1.97,
       "low": 1.88,
-      "close": 1.94,
-      "volume": 1918340
+      "close": NaN,
+      "volume": 2590507
     }
   ]
 }

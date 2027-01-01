@@ -1,18 +1,10 @@
 {
   "ticker": "NVAX",
-  "updated": "2026-12-31 20:44:20",
+  "updated": "2027-01-01 01:40:41",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-30",
-      "open": 9.33,
-      "high": 9.77,
-      "low": 9.28,
-      "close": 9.42,
-      "volume": 3984700
-    },
     {
       "date": "2026-07-01",
       "open": 9.37,
@@ -1034,8 +1026,8 @@
       "open": 7.532,
       "high": 7.5589,
       "low": 7.34,
-      "close": 7.485,
-      "volume": 1711108
+      "close": NaN,
+      "volume": 2509228
     }
   ]
 }

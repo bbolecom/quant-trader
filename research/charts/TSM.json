@@ -1,18 +1,10 @@
 {
   "ticker": "TSM",
-  "updated": "2026-12-31 20:44:29",
+  "updated": "2027-01-01 01:40:58",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-30",
-      "open": 455.61,
-      "high": 479.0,
-      "low": 453.0,
-      "close": 477.57,
-      "volume": 15074300
-    },
     {
       "date": "2026-07-01",
       "open": 467.67,
@@ -1034,8 +1026,8 @@
       "open": 341.83,
       "high": 343.0312,
       "low": 336.69,
-      "close": 339.0256,
-      "volume": 5991718
+      "close": NaN,
+      "volume": 7391703
     }
   ]
 }

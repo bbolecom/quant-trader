@@ -1,18 +1,10 @@
 {
   "ticker": "SRPT",
-  "updated": "2026-12-31 20:44:22",
+  "updated": "2027-01-01 01:40:43",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-30",
-      "open": 17.5,
-      "high": 18.19,
-      "low": 16.9,
-      "close": 17.97,
-      "volume": 4213700
-    },
     {
       "date": "2026-07-01",
       "open": 18.23,
@@ -1034,8 +1026,8 @@
       "open": 13.66,
       "high": 13.75,
       "low": 13.37,
-      "close": 13.595,
-      "volume": 2627371
+      "close": NaN,
+      "volume": 3396469
     }
   ]
 }

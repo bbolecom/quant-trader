@@ -1,18 +1,10 @@
 {
   "ticker": "QQQ",
-  "updated": "2026-12-31 20:44:17",
+  "updated": "2027-01-01 01:40:37",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-30",
-      "open": 724.18,
-      "high": 737.62,
-      "low": 723.91,
-      "close": 736.4,
-      "volume": 42121800
-    },
     {
       "date": "2026-07-01",
       "open": 729.19,
@@ -1034,8 +1026,8 @@
       "open": 668.35,
       "high": 669.5299,
       "low": 656.97,
-      "close": 662.01,
-      "volume": 27499728
+      "close": NaN,
+      "volume": 33883396
     }
   ]
 }

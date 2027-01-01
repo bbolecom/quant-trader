@@ -1,18 +1,10 @@
 {
   "ticker": "UBER",
-  "updated": "2026-12-31 01:14:41",
+  "updated": "2027-01-01 01:40:55",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-30",
-      "open": 74.78,
-      "high": 75.03,
-      "low": 71.82,
-      "close": 72.16,
-      "volume": 27806100
-    },
     {
       "date": "2026-07-01",
       "open": 72.23,
@@ -1026,8 +1018,16 @@
       "open": 59.0,
       "high": 59.1,
       "low": 58.01,
+      "close": 58.27,
+      "volume": 22423500
+    },
+    {
+      "date": "2026-12-31",
+      "open": 57.97,
+      "high": 58.395,
+      "low": 57.48,
       "close": NaN,
-      "volume": 22146030
+      "volume": 19536908
     }
   ]
 }
