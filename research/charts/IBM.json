@@ -1,18 +1,10 @@
 {
   "ticker": "IBM",
-  "updated": "2026-12-31 20:44:26",
+  "updated": "2027-01-01 01:56:48",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-30",
-      "open": 273.21,
-      "high": 282.57,
-      "low": 271.12,
-      "close": 281.21,
-      "volume": 7458400
-    },
     {
       "date": "2026-07-01",
       "open": 279.66,
@@ -1034,8 +1026,8 @@
       "open": 284.68,
       "high": 285.1,
       "low": 277.5401,
-      "close": 279.46,
-      "volume": 1863373
+      "close": NaN,
+      "volume": 3268341
     }
   ]
 }

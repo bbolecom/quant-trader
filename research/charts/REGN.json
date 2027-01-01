@@ -1,18 +1,10 @@
 {
   "ticker": "REGN",
-  "updated": "2026-12-31 20:44:26",
+  "updated": "2027-01-01 01:56:48",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-30",
-      "open": 630.95,
-      "high": 634.06,
-      "low": 622.29,
-      "close": 623.54,
-      "volume": 820900
-    },
     {
       "date": "2026-07-01",
       "open": 629.9,
@@ -1034,8 +1026,8 @@
       "open": 1036.6899,
       "high": 1041.8199,
       "low": 1023.97,
-      "close": 1026.76,
-      "volume": 192060
+      "close": NaN,
+      "volume": 642169
     }
   ]
 }

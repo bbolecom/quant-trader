@@ -1,18 +1,10 @@
 {
   "ticker": "INTU",
-  "updated": "2026-12-31 20:44:26",
+  "updated": "2027-01-01 01:56:48",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-30",
-      "open": 263.47,
-      "high": 266.11,
-      "low": 259.11,
-      "close": 261.0,
-      "volume": 5260600
-    },
     {
       "date": "2026-07-01",
       "open": 270.14,
@@ -1034,8 +1026,8 @@
       "open": 276.12,
       "high": 276.99,
       "low": 270.825,
-      "close": 275.2805,
-      "volume": 1160265
+      "close": NaN,
+      "volume": 1690359
     }
   ]
 }

@@ -1,18 +1,10 @@
 {
   "ticker": "VZ",
-  "updated": "2026-12-31 20:44:29",
+  "updated": "2027-01-01 01:55:31",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
   "bars": [
-    {
-      "date": "2026-06-30",
-      "open": 44.22,
-      "high": 44.36,
-      "low": 42.0,
-      "close": 42.34,
-      "volume": 60542600
-    },
     {
       "date": "2026-07-01",
       "open": 42.39,
@@ -1032,10 +1024,10 @@
     {
       "date": "2026-12-31",
       "open": 51.1,
-      "high": 51.13,
+      "high": 51.18,
       "low": 50.69,
-      "close": 51.095,
-      "volume": 5276002
+      "close": NaN,
+      "volume": 11089406
     }
   ]
 }
