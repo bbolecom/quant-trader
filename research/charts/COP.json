@@ -1,6 +1,6 @@
 {
   "ticker": "COP",
-  "updated": "2027-01-01 01:55:30",
+  "updated": "2027-01-02 01:55:40",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1024,10 +1024,10 @@
     {
       "date": "2026-12-31",
       "open": 140.12,
-      "high": 140.42,
+      "high": 140.46,
       "low": 138.42,
-      "close": NaN,
-      "volume": 7328902
+      "close": 139.42,
+      "volume": 7412200
     }
   ]
 }

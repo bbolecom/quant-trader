@@ -1,6 +1,6 @@
 {
   "ticker": "NKE",
-  "updated": "2027-01-01 01:55:31",
+  "updated": "2027-01-02 01:55:42",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1023,11 +1023,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 32.175,
+      "open": 32.18,
       "high": 32.51,
-      "low": 32.0436,
-      "close": NaN,
-      "volume": 21487110
+      "low": 32.04,
+      "close": 32.44,
+      "volume": 21514200
     }
   ]
 }

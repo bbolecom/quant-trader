@@ -1,6 +1,6 @@
 {
   "ticker": "NFLX",
-  "updated": "2027-01-01 01:55:31",
+  "updated": "2027-01-02 01:55:41",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1023,11 +1023,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 62.075,
+      "open": 62.08,
       "high": 62.41,
-      "low": 61.4701,
-      "close": NaN,
-      "volume": 27133269
+      "low": 61.47,
+      "close": 62.34,
+      "volume": 27181900
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "T",
-  "updated": "2027-01-01 01:55:30",
+  "updated": "2027-01-02 01:55:41",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1023,11 +1023,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 24.135,
+      "open": 24.14,
       "high": 24.3,
       "low": 24.03,
-      "close": NaN,
-      "volume": 25285149
+      "close": 24.27,
+      "volume": 25333600
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "ticker": "CVX",
-  "updated": "2027-01-01 01:55:29",
+  "updated": "2027-01-02 01:55:39",
   "period": "6mo",
   "interval": "1d",
   "source": "yfinance-live",
@@ -1023,11 +1023,11 @@
     },
     {
       "date": "2026-12-31",
-      "open": 215.055,
+      "open": 215.06,
       "high": 215.87,
       "low": 213.26,
-      "close": NaN,
-      "volume": 12344837
+      "close": 215.87,
+      "volume": 12624200
     }
   ]
 }
